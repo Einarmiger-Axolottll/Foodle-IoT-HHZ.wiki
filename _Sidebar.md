@@ -4,7 +4,9 @@
 [Living Lab Process](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
 ### IOT Principles
 [Embedded Systems and Identification](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Embedded-Systems-and-Identification)
+
 [Communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication)
+
 [Addressability](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Addressability)
 ## Iteration 1
 * [Persona](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
