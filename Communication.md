@@ -1,11 +1,14 @@
 # High Level Representation
- 
+ ![](https://drive.google.com/open?id=1qfZGnw0j2IiwMqOeeNjdoxiGtCHdyWek)
 In the high level communication overview portrayed above the typical communication method utilized by the individual services is an API over HTTP with TCP / IP. These terms define the network layers according to the following figure:
- 
+![](https://s3.eu-central-1.amazonaws.com/knowlegebase-images/070_protocols/020_http/fig1.png)
+
 https://developer.bosch.com/web/xdk/http
 # Alexa
 Alexa acts as a central element for providing music or videos as a response to the RFID tag being scanned. Alexa is directly integrated into the home network through WiFi and can therefore access the Amazon Voice Service and Amazon web services in the cloud via the open API. Interfaces to other third party systems are established between Amazon webservices and the third party server instance via the provided REST service. 
- 
+
+![](https://devopedia.org/images/article/112/9172.1535733841.jpg)
+
 Jensen, Jenny. 2017. "Alexa App Development." KRM Associates, September 27. Accessed 2018-08-31.
 
 # Philips Hue
