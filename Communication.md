@@ -1,18 +1,20 @@
-# High Level Representation
+The following page outlines the different communication mechanisms that are necessary to allow the various embedded systems to work together.
+
+## High Level Representation
  ![](https://ucf0eec352b66152bbb0c685a9e7.previews.dropboxusercontent.com/p/thumb/AAou51m8nokoZmPMXbPuxK1p3bEopwQsHByl_N0NVax5RYQ18-CpjXz_ypcacM90KD605UU0S0cg9byBMylY-NybiFeC3DmfFwzEc0A9U-PR2Iz8qjIM9Kt061aFAUv45eP4pJry9opFkrRx79HAqm-s123I7Z5HjMFPBQ78lMsFlDKfP7MqtlanBm-YQ4qxbkVpoEE2VjDZMXDkBj41IWZ8RRCOnxnNX_ozXkQIQAHKMehWGEzZ6iD-pbGpJzorqhsZjWgDYBDLgS-1fOPrkgyZkZ3jIZYaeuenXNzXi9mAHm7hVaLpDlxvDYTb5QDLNGJnYe9_IksUkVCCEJGfgfDFPqrofCqb9KKbbHsMaJAYpA/p.png?fv_content=true&size_mode=5)
 
 In the high level communication overview portrayed above the typical communication method utilized by the individual services is an API over HTTP with TCP / IP. These terms define the network layers according to the following figure:
 ![](https://s3.eu-central-1.amazonaws.com/knowlegebase-images/070_protocols/020_http/fig1.png)
 
 https://developer.bosch.com/web/xdk/http
-# Alexa
+## Alexa
 Alexa acts as a central element for providing music or videos as a response to the RFID tag being scanned. Alexa is directly integrated into the home network through WiFi and can therefore access the Amazon Voice Service and Amazon web services in the cloud via the open API. Interfaces to other third party systems are established between Amazon webservices and the third party server instance via the provided REST service. 
 
 ![](https://devopedia.org/images/article/112/9172.1535733841.jpg)
 
 Jensen, Jenny. 2017. "Alexa App Development." KRM Associates, September 27. Accessed 2018-08-31.
 
-# Philips Hue
+## Philips Hue
 Philips Hue relies on a mesh ZigBee network to enable communication between the network participants as well as external parties. A ZigBee network consist of individual nodes, in this case light switches, lights, sensors and the central bridge, that transfer packages between each other to enable a low power consumption and minimum response times. As the name suggests, the network is based on the standardized ZigBee 3.0 communication protocol and frequency (~2,4GHz). 
 https://developers.meethue.com/zigbee-3-0-support-in-hue-ecosystem/
 https://statusq.org/archives/2018/01/09/8435/
@@ -26,7 +28,7 @@ Due to the fact that the light bulbs are based to the most part on the standardi
 A Novel Design of IEEE 802.15.4 and Solar Based Autonomous Water Quality Monitoring Prototype using ECHERP - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/IEEE-802154-ZigBee-Architecture_fig1_259866126 [accessed 5 Jan, 2020] 
 https://www.researchgate.net/publication/267271323_Enhanced_AODV_protocol_for_ZigBee_Wireless_Sensor_Network
 
-# Kitchen Appliance
+## Kitchen Appliance
 The kitchen appliance (e.g. Oven or Food Processor) has a direct connection to the home’s router via Wifi or Ethernet cable. This connection allows the machine to log into the Cloud-solution from the provider. In the following illustration the Bosch Home connect device architecture is illustrated. 
 
 ![](https://developer.home-connect.com/sites/default/files/maps/BSH_DeveloperPortal_Howitworks_Hotspot-2.jpg) 
