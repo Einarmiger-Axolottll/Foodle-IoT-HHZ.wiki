@@ -1,1 +1,19 @@
-...
+In order to allow the system to operate each component or smart object within the network must be able to identify itself as well as any communication partners it has. While some components can be addressed directly, others provide an API that separates the individual hardware components from the network.
+In this use case, a combination of the various methods is being utilized. 
+
+## IFTTT (Actuator / Trigger)
+The smartphone identifies itself through the IP-address in the local network as well as the IFTTT user-account. Through IFTTT the additional services are accessed. 
+
+## Alexa (Voice and Music Assistant)
+The Amazon Alexa device is directly linked to the Amazon account and can therefore be addressed using an API as well as the user credentials. The Amazon API provides a list of the available connected devices, which can then be referenced within IFTTT. 
+
+## Kitchen Appliance
+Within the scope of this project it is also assumed that the kitchen appliance has an API similar to that found in current Bosch appliances, which requires the user credentials of the provider’s web application to address an individual appliance. Bosch uses Home Connect as their central cloud service. Each component is addressed using a Home Appliance ID (haid). 
+https://developer.home-connect.com/docs/coffee-maker/supported_programs_and_options
+
+## Philips Hue (Smart Lights)
+The first network and communication solution for Hue lights listed in the communication paragraph focuses on integrating the lights directly via ZigBee. Within a ZigBee network the addressability of components is managed via each node’s network address (NwkAddr). The initial package can be sent to any node (ZigBee Coordinator or End Device) within the ZigBee network, which will then route the information to the correct node within the network. 
+https://www.edn.com/zigbee-applications-part-4-zigbee-addressing/
+The Philips hue ecosystem is built on a central bridge that coordinates and administrates the lights within the network. This bridge also provides two APIs for external applications to access the lights services. One API can be accessed directly via the local network, the other API uses the account-based cloud access to send commands to the Hue installation.  As this use-case is based on IFTTT, the cloud API will be used. Addressability via the cloud account is provided through identifiers based on the lamps registered with the Hue bridge. 
+https://developers.meethue.com/develop/get-started-2/
+https://ifttt.com/hue
