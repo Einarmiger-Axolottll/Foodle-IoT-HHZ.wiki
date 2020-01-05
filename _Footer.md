@@ -1,0 +1,1 @@
+We are students at the "Herman Hollerith Zentrum" (HHZ) in Böblingen and will be graduating with a masters degree in Digital Business Management. 
