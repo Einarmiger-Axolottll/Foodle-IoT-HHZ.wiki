@@ -3,7 +3,9 @@
 ### Research Approach
 [Living Lab Process](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
 ### IOT Principles
-[Embedded Systems and Identification](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Embedded-Systems-and-Identification)
+[Embedded Systems and Smart Objects](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Embedded-Systems-and-Smart-Objects)
+
+[Identification](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Identification)
 
 [Communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication)
 
