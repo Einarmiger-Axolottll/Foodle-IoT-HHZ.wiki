@@ -1,5 +1,6 @@
 # High Level Representation
- ![](https://drive.google.com/open?id=1qfZGnw0j2IiwMqOeeNjdoxiGtCHdyWek)
+ ![](https://ucb5373ade2585453af234bcb6be.dl.dropboxusercontent.com/cd/0/get/AvliaQlGjVoMP8ZpccFITub4ivg4P4uSZ8nZwqiWm255lZFUdejL1dTXOmqbXOomznKHEGd6Mlc1Hm9AqB5Rnljt8x5d9EX-zzTqnHHabGg1M0EMF57Vg1l5EnZHaNiKcis/file?_download_id=98287106417771471715469351723797362415734666798139704914448389259&_notify_domain=www.dropbox.com&dl=1)
+
 In the high level communication overview portrayed above the typical communication method utilized by the individual services is an API over HTTP with TCP / IP. These terms define the network layers according to the following figure:
 ![](https://s3.eu-central-1.amazonaws.com/knowlegebase-images/070_protocols/020_http/fig1.png)
 
