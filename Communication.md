@@ -1,5 +1,5 @@
 # High Level Representation
- ![](https://ucb5373ade2585453af234bcb6be.dl.dropboxusercontent.com/cd/0/get/AvliaQlGjVoMP8ZpccFITub4ivg4P4uSZ8nZwqiWm255lZFUdejL1dTXOmqbXOomznKHEGd6Mlc1Hm9AqB5Rnljt8x5d9EX-zzTqnHHabGg1M0EMF57Vg1l5EnZHaNiKcis/file?_download_id=98287106417771471715469351723797362415734666798139704914448389259&_notify_domain=www.dropbox.com&dl=1)
+ ![](https://ucf0eec352b66152bbb0c685a9e7.previews.dropboxusercontent.com/p/thumb/AAou51m8nokoZmPMXbPuxK1p3bEopwQsHByl_N0NVax5RYQ18-CpjXz_ypcacM90KD605UU0S0cg9byBMylY-NybiFeC3DmfFwzEc0A9U-PR2Iz8qjIM9Kt061aFAUv45eP4pJry9opFkrRx79HAqm-s123I7Z5HjMFPBQ78lMsFlDKfP7MqtlanBm-YQ4qxbkVpoEE2VjDZMXDkBj41IWZ8RRCOnxnNX_ozXkQIQAHKMehWGEzZ6iD-pbGpJzorqhsZjWgDYBDLgS-1fOPrkgyZkZ3jIZYaeuenXNzXi9mAHm7hVaLpDlxvDYTb5QDLNGJnYe9_IksUkVCCEJGfgfDFPqrofCqb9KKbbHsMaJAYpA/p.png?fv_content=true&size_mode=5)
 
 In the high level communication overview portrayed above the typical communication method utilized by the individual services is an API over HTTP with TCP / IP. These terms define the network layers according to the following figure:
 ![](https://s3.eu-central-1.amazonaws.com/knowlegebase-images/070_protocols/020_http/fig1.png)
