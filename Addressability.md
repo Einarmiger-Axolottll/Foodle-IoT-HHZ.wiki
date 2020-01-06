@@ -13,11 +13,11 @@ Within the scope of this project it is assumed that the kitchen appliance has an
 https://developer.home-connect.com/docs/coffee-maker/supported_programs_and_options
 
 ## Philips Hue (Smart Lights)
-The first network and communication solution for Hue lights listed in the communication paragraph focuses on integrating the lights directly via ZigBee. Within a ZigBee network the addressability of components is managed via each node’s network address (NwkAddr). The initial package can be sent to any node (ZigBee Coordinator or End Device) within the ZigBee network, which will then route the information to the correct node within the network. 
+The first network and communication solution for Hue lights listed in the [communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication) page focuses on integrating the lights directly via ZigBee. Within a ZigBee network the addressability of components is managed via each node’s network address (NwkAddr). The initial package can be sent to any node (ZigBee Coordinator or End Device) within the ZigBee network, which will then route the information to the correct node within the network. 
 
 https://www.edn.com/zigbee-applications-part-4-zigbee-addressing/
 
-The Philips hue ecosystem is built on a central bridge that coordinates and administrates the lights within the network. This bridge also provides two APIs for external applications to access the lights services. One API can be accessed directly via the local network, the other API uses the account-based cloud access to send commands to the Hue installation.  As this use-case is based on IFTTT, the cloud API will be used. Addressability via the cloud account is provided through identifiers based on the lamps registered with the Hue bridge. 
+The second way of addressing Hue lights is through the central ZigBee coordinator (See [communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication)). The role of coordinator for this use-case can be handled directly by the hue bridge or by an Amazon echo model that has a ZigBee hub built in. As the Philips Hue hub is the native solution, the interfaces provided by this hub will be analyzed in more detail in terms of addressability. While one API can be accessed directly via the local network, the other API uses the account-based cloud access to send commands to the Hue installation.  For a connection via IFTTT the cloud API will be used. Addressability via the cloud account is provided through identifiers based on the lamps registered with the Hue bridge. The hub lists the lamps according to the order in which they were registered with the hub.  
 
 https://developers.meethue.com/develop/get-started-2/
 https://ifttt.com/hue
