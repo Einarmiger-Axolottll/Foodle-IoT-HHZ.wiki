@@ -5,8 +5,6 @@
 ### IOT Principles
 [Embedded Systems and Smart Objects](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Embedded-Systems-and-Smart-Objects)
 
-[Identification](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Identification)
-
 [Communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication)
 
 [Addressability](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Addressability)
