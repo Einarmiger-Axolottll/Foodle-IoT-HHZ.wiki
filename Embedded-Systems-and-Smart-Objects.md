@@ -10,6 +10,6 @@ There are several embedded systems and smart objects involved in enabling this u
 
 
 
-### Sources
+## References
 
 `[1] Henzinger T.A., Sifakis J. (2006) The Embedded Systems Design Challenge. In: Misra J., Nipkow T., Sekerinski E. (eds) FM 2006: Formal Methods. FM 2006. Lecture Notes in Computer Science, vol 4085. Springer, Berlin, Heidelberg`
