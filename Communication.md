@@ -45,7 +45,7 @@ The kitchen appliance (e.g. Oven or Food Processor) has a direct connection to t
 
 Third party services or devices have the option to access an API on the server, which provides the necessary calls to control the kitchen appliance. 
 
-## References
+### References
 
 `[1] https://developer.bosch.com/web/xdk/http`
 
