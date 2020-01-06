@@ -2,13 +2,13 @@ In order to allow the system to operate each component or smart object within th
 In this use case, a combination of the various methods is being utilized. 
 
 ## IFTTT (Actuator / Trigger)
-The smartphone identifies itself through the IP-address in the local network as well as the IFTTT user-account. Through IFTTT the additional services are accessed. 
+The smartphone identifies itself through its IP-address in the local network as well as the IFTTT user-account. Through the IFTTT triggers and thus through the cloud service (see [communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication)) the additional services are accessed. 
 
 ## Alexa (Voice and Music Assistant)
-The Amazon Alexa device is directly linked to the Amazon account and can therefore be addressed using an API as well as the user credentials. The Amazon API provides a list of the available connected devices, which can then be referenced within IFTTT. 
+The Amazon Alexa device is directly linked to the Amazon account and can therefore be addressed using an API as well as the user credentials. The Amazon API provides a list of the available connected devices, which can then be referenced within IFTTT. Devices are free to access this API, as long as they are complying with the necessary OAuth2.0 procedure.
 
 ## Kitchen Appliance
-Within the scope of this project it is also assumed that the kitchen appliance has an API similar to that found in current Bosch appliances, which requires the user credentials of the provider’s web application to address an individual appliance. Bosch uses Home Connect as their central cloud service. Each component is addressed using a Home Appliance ID (haid). 
+Within the scope of this project it is assumed that the kitchen appliance has an API similar to that found in current Bosch appliances, which requires the user credentials of the provider’s (e.g. Bosch) web application to address an individual appliance. Bosch uses Home Connect as their central cloud service. Each component is addressed using the users account in combination with a Home Appliance ID (haid). Similar to Amazon, the OAuth 2.0 procedure must be followed to access this API. 
 
 https://developer.home-connect.com/docs/coffee-maker/supported_programs_and_options
 
