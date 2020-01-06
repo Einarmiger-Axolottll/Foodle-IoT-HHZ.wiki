@@ -18,7 +18,7 @@ The first network and communication solution for Hue lights listed in the [commu
 
 The external way (via HTPP / TCP / IP) of addressing Hue lights is through the central ZigBee coordinator (See [communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication)). The role of coordinator for this use-case can be handled directly by the hue bridge or by an Amazon echo model that has a ZigBee hub built in. As the Philips Hue hub is the native solution, the following statement will be focused on this scenario. While one API can be accessed directly via the local network, the other API uses the account-based cloud access to send commands to the Hue installation. For a connection via IFTTT the cloud API will be used. Addressability via the cloud account is provided through unique device IDs. These IDs are assigned and managed by the ZigBee coordinator and are translated to the Network Addresses when receiving a command [3][4].
 
-## References
+### References
 
 `[1] https://developer.home-connect.com/docs/coffee-maker/supported_programs_and_options`
 
