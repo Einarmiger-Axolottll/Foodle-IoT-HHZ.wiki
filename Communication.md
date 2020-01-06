@@ -1,7 +1,9 @@
 The following page outlines the different communication mechanisms that are necessary to allow the various embedded systems to work together.
 
 ## High Level Representation
- ![](https://ucf0eec352b66152bbb0c685a9e7.previews.dropboxusercontent.com/p/thumb/AAou51m8nokoZmPMXbPuxK1p3bEopwQsHByl_N0NVax5RYQ18-CpjXz_ypcacM90KD605UU0S0cg9byBMylY-NybiFeC3DmfFwzEc0A9U-PR2Iz8qjIM9Kt061aFAUv45eP4pJry9opFkrRx79HAqm-s123I7Z5HjMFPBQ78lMsFlDKfP7MqtlanBm-YQ4qxbkVpoEE2VjDZMXDkBj41IWZ8RRCOnxnNX_ozXkQIQAHKMehWGEzZ6iD-pbGpJzorqhsZjWgDYBDLgS-1fOPrkgyZkZ3jIZYaeuenXNzXi9mAHm7hVaLpDlxvDYTb5QDLNGJnYe9_IksUkVCCEJGfgfDFPqrofCqb9KKbbHsMaJAYpA/p.png?fv_content=true&size_mode=5)
+ ![](https://ucc2b51e94e6a686a72521050bd4.previews.dropboxusercontent.com/p/thumb/AAp_3nfn2J3qLGGcJOJgjDWXNZ_JlOQHZuRrE_dYd6fLSQ1LjkkSYNNSZZFKLtUQfLMNjuKMpzC5x245iKEY7VvBpPfnNrpIM7n4PqHyDIoeSSUUiM9lHkFX7SdcJVJnINKubOB8ph6xjznHXEpbzN5l5kMWV_Zp_aiOVrlMTjn-r8fqNB8b3FiK624lEYaYCxlShJ6c1rOjtdgt2jL06RJM5GVf2LAyFceQ06ZkGBDth8Ts-fuc7DwvssaVLus42UQ5KTw0heUz7CGh-_LgvbRAMTQL1tzAjvdiCfH1mRHjeTIHL0kQstmgBT6vtSAW4PS5lABZ-uAnHnl3ahxUdEsjWhUD3BmZhyQCj_h6kYSvxQ/p.png?fv_content=true&size_mode=5)
+
+
 
 In the high level communication overview portrayed above the typical communication method utilized by the individual services is an API over HTTP with TCP / IP. These terms define the network layers according to the following figure:
 ![](https://s3.eu-central-1.amazonaws.com/knowlegebase-images/070_protocols/020_http/fig1.png)
