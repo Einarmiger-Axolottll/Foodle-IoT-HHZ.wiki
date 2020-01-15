@@ -1,19 +1,14 @@
 # Foodle Wiki
-[Introduction](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
-
-[Organization](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
+[Introduction](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/) <br>
+[Organization](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/) <br>
 ### Research Approach
-[Living Lab Process](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Living-Lab-Method)
-
-[Design Principles](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Design-Principles)
+[Living Lab Process](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Living-Lab-Method) <br>
+[Design Principles](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Design-Principles) <br>
 ### IOT Principles
-[Embedded Systems and Smart Objects](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Embedded-Systems-and-Smart-Objects)
-
-[Identification](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Identification)
-
-[Communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication)
-
-[Addressability](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Addressability)
+[Embedded Systems and Smart Objects](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Embedded-Systems-and-Smart-Objects) <br>
+[Identification](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Identification) <br>
+[Communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication) <br>
+[Addressability](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Addressability) <br>
 ## Iteration 1
 #### [Co-Creation](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
 * [Persona](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
