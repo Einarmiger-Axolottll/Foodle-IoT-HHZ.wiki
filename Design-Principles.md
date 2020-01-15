@@ -1,3 +1,4 @@
+## Design Principles for IoT Applications
 The fundamental idea of IoT is to embed smart objects (devices with sensors and communication technologies) in our environment.<br> 
 The device as such is still fully recognizable and usable but has additional benefits for the user due to the embedded computer: 
 * Sensors record the environment of the object and the user interactions with the object. 
