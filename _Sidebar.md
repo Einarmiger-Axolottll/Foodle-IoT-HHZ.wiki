@@ -19,7 +19,7 @@
 * [Elevator Pitch](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
 #### [Exploration](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
 * [User Story Mapping MVP](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
-* [Test Set-Up](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
+* [Test Set-Up](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Test-Set-Up)
 * [Mock Up](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
 #### [Experimentation](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
 #### [Evaluation](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
