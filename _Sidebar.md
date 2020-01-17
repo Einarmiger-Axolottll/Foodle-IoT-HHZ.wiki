@@ -4,15 +4,15 @@
 ### Research Approach
 [Living Lab Process](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Living-Lab-Method) <br>
 [Design Principles](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Design-Principles)
-### IOT Principles
+### IoT Principles
 [Embedded Systems and Smart Objects](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Embedded-Systems-and-Smart-Objects) <br>
 [Identification](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Identification) <br>
 [Communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication) <br>
 [Addressability](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Addressability)
 ## Iteration 1
 #### [Co-Creation](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
-* [Persona](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
-* [Value Proposition Canvas](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
+* [Persona](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Persona)
+* [Value Proposition Canvas](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Value Proposition)
 * [Value Driver](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
 * [Product Vision Board](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
 * [Lean Canvas](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
