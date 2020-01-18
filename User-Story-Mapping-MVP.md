@@ -4,8 +4,7 @@
 <br>
 
 ## Definition of MVP
-<br>
-<br>
+The term MVP meaning _minimum viable product_ is a development technique of the Lean Startup concept popularized by Eric Ries. It is defined as 'that version of a new product which allows a team to collect the maximum amount of validated learning about customers with the least effort', which means to develop a first product with just sufficient features to attract and satisfy early adopters. [1] 
 <br>
 
 ## Decision for the MVP
@@ -15,3 +14,7 @@ Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on 
 
 ## Iteration 2 and 3 user stories
 The following iterations present extensions of the IoT solution and the proposed value: For iteration 2, the application of user information embedded via wearable as well as the atmosphere adjustment for a genuine restaurant experience according to desired light and music choice as part of a smart home solution are integrated. In iteration 3, the smart lock for a hassle-free Fresh-Box delivery plays the central part.
+<br>
+<br>
+<br>
+[1] https://leanstartup.co/what-is-an-mvp/
