@@ -1,0 +1,1 @@
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Lean_Canvas.png)
