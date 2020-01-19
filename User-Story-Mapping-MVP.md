@@ -18,6 +18,7 @@ Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on 
 The following iterations present extensions of the IoT solution and the proposed value: For iteration 2, the application of user information embedded via wearable as well as the atmosphere adjustment for a genuine restaurant experience according to desired light and music choice as part of a smart home solution are integrated. In iteration 3, the smart lock for a hassle-free Fresh-Box delivery plays the central part.
 <br>
 <br>
-<br>
-[1] Patton J., (2014): User Story Mapping: Discover the Whole Story, Build the Right Product <br>
-[2] https://leanstartup.co/what-is-an-mvp/
+***
+### References <br>
+`[1] Patton J., (2014): User Story Mapping: Discover the Whole Story, Build the Right Product` <br>
+`[2] https://leanstartup.co/what-is-an-mvp/`
