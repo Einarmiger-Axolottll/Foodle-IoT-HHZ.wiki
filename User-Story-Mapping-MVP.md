@@ -1,7 +1,7 @@
 ## User Story Mapping
 User Story Mapping is a technique used within the agile software development. When splitting large sets of requirements into smaller slices for building a product step-by-step, User Story Mapping helps not to lose sight of the big picture.
-<br>
 Furthermore, the method helps to create a common understanding within the development team and to focus on the features generating real value for the user. [1]
+<br>
 <br>
 Within our team, we first created story cards that briefly describe the activities that the user wishes to perform. In a second step, we then thought about the sequence in which the activities will be performed and mapped the story cards in a flow from left to right. 
 
