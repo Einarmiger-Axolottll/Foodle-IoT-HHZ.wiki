@@ -2,8 +2,8 @@ Personas are fictional characters, which are created based upon a research in or
 
 We created two Personas to show the different users´ needs and expectations.
 
-Timo - The Professional who wants fresh and self-made food.
+Timo - The Professional who wants fresh and "self-made" food.
+![](https://user-images.githubusercontent.com/11192345/72895470-bc41db80-3d1d-11ea-958e-b68e12e242bb.jpg)
 
-
-Jana & Pascal - The couple 
+Jana & Pascal - The couple who wants time together with fresh and "self-made" food.
 ![](https://user-images.githubusercontent.com/11192345/72895469-bc41db80-3d1d-11ea-83a3-8d394c6861b2.jpg)
