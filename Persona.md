@@ -4,4 +4,4 @@ We created two Personas to show the different users´ needs and expectations.
 
 Timo - The Professional who wants fresh and self-made food.
 
-https://user-images.githubusercontent.com/11192345/72894504-bfd46300-3d1b-11ea-8599-75274a52755f.jpg
+![](https://user-images.githubusercontent.com/11192345/72894504-bfd46300-3d1b-11ea-8599-75274a52755f.jpg)
