@@ -1,4 +1,4 @@
-**# This section describes the UI/UX - User Design Interface using the Foodle App**
+# This section describes the UI/UX - User Design Interface using the Foodle App
 
 ## The Main Menu
-![](/Users/berndheisler/Desktop/Main Menu.png)
+![](https://drive.google.com/drive/u/1/folders/1gV8fCecwA1VLuwADGGpOF6gVn-zLknm5)
