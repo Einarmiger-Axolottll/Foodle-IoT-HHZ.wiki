@@ -1,7 +1,7 @@
 # Description of the Foodle App as User Interface
 
 The interactive Foodle App can also be viewed on InVision App Mock-Up. 
-Therefore, please go through the Steps:
+Therefore, please go through the following Steps:
 1. Download the InVision App from App Store (free of charge)
 2. Click on the following InVision Share File: https://projects.invisionapp.com/share/BRG19233096Y89 
 3. Now the Foodle App will appear on your InVision App
