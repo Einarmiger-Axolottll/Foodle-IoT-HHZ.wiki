@@ -2,7 +2,6 @@
 The fundamental idea of IoT is to embed smart objects (devices with sensors and communication technologies) in our environment.<br> 
 The device as such is still fully recognizable and usable but has additional benefits for the user due to the embedded computer: 
 * Sensors record the environment of the object and the user interactions with the object. 
-* Actuators receive commands from the object and execute the user interactions.
 * Network capabilities enable the networking with other smart objects, the access to internet services or the interaction with people.
 
 The smart object captures the user’s situation and reacts accordingly. In order to ensure that the technology reacts/interacts to a certain extent in the same way as a user would do, it is recommended that the design principles characteristics of IoT are observed during the development process.
