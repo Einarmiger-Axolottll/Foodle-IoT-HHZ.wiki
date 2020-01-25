@@ -37,12 +37,12 @@ Explain - Explain - Explain
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Food_Choice.png)
 
-## Swipe Italian Food
+## Example: Swipe Italian Food
 Explain - Explain - Explain
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Italian_Food.png)
 
-## Swipe Thai Food
+## Example: Swipe Thai Food
 Explain - Explain - Explain
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Thai_Food_Choice.png)
