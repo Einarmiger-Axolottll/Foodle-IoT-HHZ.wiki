@@ -3,7 +3,7 @@
 ## Log In
 Explain - Explain - Explain
 
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Log_In2.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Log_In.png)
 
 ## Main Menu
 Explain - Explain - Explain
