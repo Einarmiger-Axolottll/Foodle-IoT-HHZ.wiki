@@ -1,0 +1,1 @@
+Structure of our team and who did what
