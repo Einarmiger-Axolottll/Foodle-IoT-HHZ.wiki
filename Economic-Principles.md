@@ -11,3 +11,6 @@ IoT-Value Driver: Integration mit Nutzer durch QR-Codes + Anreiz durch Belohnung
 IoT als neuartige Messmethode / -instrument: kontextsensitiv, (auch) personalisiert
 Neues Verhalten von Geschäftsprozessen: Balance/Gleichgewicht zwischen Parkboxen wird an den Kunden delegiert, weniger Ausgaben an Mitarbeiter
 Predictive Behavior: Anreiz für Belohnungssystem prüfen und daraus lernen, Stoßzeiten erlernen und dementsprechend präventiv die Parkboxen organisieren
+
+### References <br>
+`[1] Fleisch, E. (2007, January). What is the Internet of Things? An Economic Perspective` <br>
