@@ -8,61 +8,61 @@ Therefore, please go through the following Steps:
 
 
 ## Log In
-Explain - Explain - Explain
+The entry point for the App is the Log-in Function. Straight forward and not different than any other App.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Log_In.png)
 
 ## Main Menu
-Explain - Explain - Explain
+The Main Menu gives options to select food, control the kitchen applications such as oven and thermo mix, control the ambient house conditions such as lightning and select music.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Main_Menu2.png)
 
 ## Connect to Smart Home
-Explain - Explain - Explain
+Within this category you connect to Apple Watch, Fitness Apps, Alexa, Lights, Key Locks, Music Streaming Services and other solutions within the Smart Home environment.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Connect.png)
 
 ## Kitchen Control
-Explain - Explain - Explain
+This section gives access to control the selected Kitchen Applications. In this example you can control the oven and select from a choice of preset cooking set-ups.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Oven_Control.png)
 
 ## Current Location (Geo Fencing)
-Explain - Explain - Explain
+The category 'Current Location' will help you to check your current position within your city and request the estimated time required until being at home.  
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Geo_Fencing.png)
 
 ## Swipe for Food
-Explain - Explain - Explain
+You are hungry and start thinking about what you want to eat tonight. Inside 'Food Choice' you can choose from a wide selection of options such as Italian kitchen (Pizza, Pasta), Thai Food, Vegetarian Food, Low Carb selections and many, many more.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Food_Choice.png)
 
 ## Example: Swipe Italian Food
-Explain - Explain - Explain
+This is an example of  choices from local Italian food providers.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Italian_Food.png)
 
 ## Example: Swipe Thai Food
-Explain - Explain - Explain
+Or, you fancy Thai Food! 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Thai_Food_Choice.png)
 
 ## Select Meal
-Explain - Explain - Explain
+For example, you want to eat Pat Thai tonight, a famous national Thai meal. Swipe to the section 'Ingredients' to have a look into what's inside the meal. Continue to 'Order' if that if your choice of tonight.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Order_Meal.png)
 
 ## Check Ingredients
-Explain - Explain - Explain
+Ingredients will show you what's inside your meal and it shows you any potential allergies. 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Ingredients.png)
 
 ## Place Order
-Explain - Explain - Explain
+Place the order for your favorite choice, determine for how many people and at what time. Payment will be convenient via Apple Pay, Google Pay or PayPal.Together with the food you will receive via the Tag the ambient condition at home as you like it with light set-up and music. 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Order.png)
 
 ## Scan Code
-Explain - Explain - Explain
+Yes - Just scan the Code, the oven and all other pre-set conditions will start. Just Great! 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Scan_me.png)
