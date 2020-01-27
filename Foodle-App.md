@@ -15,17 +15,12 @@ The entry point for the App is the Log-in Function. Straight forward and not dif
 ## Main Menu
 The Main Menu gives options to select food, control the kitchen applications such as oven and thermo mix, control the ambient house conditions such as lightning and select music.
 
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Main_Menu2.png)
-
-## Connect to Smart Home
-Within this category you connect to Apple Watch, Fitness Apps, Alexa, Lights, Key Locks, Music Streaming Services and other solutions within the Smart Home environment.
-
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Connect.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Main_Menu.png)
 
 ## Kitchen Control
 This section gives access to control the selected Kitchen Applications. In this example you can control the oven and select from a choice of preset cooking set-ups.
 
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Oven_Control.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Kitchen_Control.png)
 
 ## Current Location (Geo Fencing)
 The category 'Current Location' will help you to check your current position within your city and request the estimated time required until being at home.  
