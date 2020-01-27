@@ -12,7 +12,7 @@ Short description of how our project started and we came to our idea of the Food
 6. Preparing the table bill
 7. Paying the bill
 
-Foodle avoids the following Media Breaks: 1, 2, 4, 5, 6, 7
+Foodle avoids the following Media Breaks: 1, 2, 4, 5, 6, 7 <br>
 In what way Media Break 3 can be eliminated is not considered at this time as it is dependent on a third party provider.
 
 
