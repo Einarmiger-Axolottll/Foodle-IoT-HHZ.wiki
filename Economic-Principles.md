@@ -25,7 +25,8 @@ New and multiple data can be put into context to generate more accurate conclusi
 
 ## The Internet of Things‐Products‐Services Logic
 From an abstract perspective the logic of Internet of Things Business Models can be summarized to a simple formula: The Internet of Things-Products-Services Logic.
-The value of an IoT solution is achieved by merging a physical product with a digital service. [2]  
+The value of an IoT solution is achieved by merging a physical product with a digital service. [2] 
+![](Medien/Fleischformel.jpg) 
 
 ### References <br>
 `[1] Fleisch, E. (2010, January). What is the Internet of Things? An Economic Perspective. Auto-ID Labs White Paper` <br>
