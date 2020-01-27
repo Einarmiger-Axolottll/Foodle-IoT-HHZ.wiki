@@ -20,7 +20,7 @@ The Main Menu gives options to select food, control the kitchen applications suc
 ## Kitchen Control
 This section gives access to control the selected Kitchen Applications. In this example you can control the oven and select from a choice of preset cooking set-ups.
 
-
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Control.png)
 
 ## Current Location (Geo Fencing)
 The category 'Current Location' will help you to check your current position within your city and request the estimated time required until being at home.  
