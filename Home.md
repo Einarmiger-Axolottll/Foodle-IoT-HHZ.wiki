@@ -1,4 +1,4 @@
-Welcome to the Foodle-IoT-HHZ wiki!
+## Welcome to the Foodle-IoT-HHZ wiki!
 
 Within the scope of our Master's program 'Digital Business Management' at the Herman Hollerith Zentrum (HHZ) in Boeblingen, we took the lecture "Internet of Things" (IoT). In order to enhance our understanding and learnings in this lecture, we were offered a two-day hackathon with the goal of applying the lecture content hands-on in a group project in the fields of 'IoT restaurant replicator at home'.
 
