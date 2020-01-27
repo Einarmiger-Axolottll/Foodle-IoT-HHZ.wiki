@@ -63,6 +63,6 @@ Place the order for your favorite choice, determine for how many people and at w
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Order.png)
 
 ## Scan Code
-Yes - Just scan the Code, the oven and all other pre-set conditions will start. Just Great! 
+Yes - just scan the Code, the oven and all other pre-set conditions will start. Just Great! 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Scan_me.png)
