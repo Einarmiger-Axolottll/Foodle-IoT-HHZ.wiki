@@ -4,4 +4,4 @@ Within the scope of our Master's program 'Digital Business Management' at the He
 
 With the goal of creating a user-centered IoT solution minimum viable product (MVP) for a restaurant replicator, we applied the Living Lab research method during the hackathon, where we took the IoT design principles as well as the IoT product-service logic of Edgar Fleisch into account and documented all project findings and results in this repository.
 
-IMG-20200127-WA0002
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/IMG-20200127-WA0002.jpg)
