@@ -15,7 +15,6 @@
 #### [Co-Creation [1]](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Co-Creation-[1])
 * [Personas](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Persona)
 * [Value Proposition Canvas](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Value-Proposition)
-* [Value Driver](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Value-Driver)
 * [Product Vision Board](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Product-Vision-Board)
 * [Lean Canvas](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Lean-Canvas)
 * [Elevator Pitch](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Elevator-Pitch)
