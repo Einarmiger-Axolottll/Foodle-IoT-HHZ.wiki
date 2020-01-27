@@ -1,5 +1,5 @@
 # Foodle Wiki
-[Introduction](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Introduction) <br>
+[Introduction](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/) <br>
 [Organization](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Organization)
 ### Research Approach
 [Living Lab Process](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Living-Lab-Method) <br>
