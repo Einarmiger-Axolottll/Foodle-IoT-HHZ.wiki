@@ -5,7 +5,7 @@
 [Living Lab Process](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Living-Lab-Method) <br>
 [Design Principles](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Design-Principles)
 ### Economic Principles
-[Economic Principles Fleisch](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Economic-Principles)
+[Economic Principles Fleisch](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Economic-Principles)<br>
 [Media Breaks](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Media Breaks)
 ### IoT Principles
 [Embedded Systems and Smart Objects](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Embedded-Systems-and-Smart-Objects) <br>
