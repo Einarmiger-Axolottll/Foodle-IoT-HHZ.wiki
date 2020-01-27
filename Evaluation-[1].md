@@ -1,21 +1,21 @@
-In the evaluation phase we evaluate the results gained in the experimentation phase and check our hypotheses. Identified issues go to the next iteration
+In the evaluation phase we evaluate the results gained in the experimentation phase and check our hypotheses. Identified issues will be handled within the next iteration.
 
 ## Validation of Hypotheses
-**1. Hypothese**
+**1. Hypothese** <br> 
+* _We believe that using a Foodle DeliveryBox with an NFC Tag saves time eating at home in comparison to a visit in a restaurant. We know we are right when time saving for users is on average 20%._
 
-We split the subjects into two user test groups. 
-We measure the time each user needs on the preset itinerary as outlined below:
-Restaurant way:
-Office → Restaurant → Order - Eat → Home → Finish
-Foodle way:
+We split the subjects into two user test groups. We measure the time each user needs on the preset itinerary as outlined below: <br>
+**Restaurant way:** <br>
+Office → Restaurant → Order - Eat → Home → Finish <br>
+**Foodle way:** <br>
 Office → Home (in meantime start kitchen by App) → arrive home and put food into oven → wait for food to finish → Eat → Finish 
 
-Average time of control group 1 (Restaurant):
-Average time of control group 2 (Foodle):
-Difference between both groups:
+Average time of control group 1 (Restaurant): <br>
+Average time of control group 2 (Foodle): <br>
+Difference between both groups: <br>
 
-
-2. Hypothese
+**2. Hypothese** <br>
+* _We believe that using Foodle DeliveryBox with an NFC Tag provides users the same experience like in a restaurant. We know we are right when 20 users test our solution and 13 users confirm this._
 
 ## Check of IoT Design principles 
 Does our IoT application fulfil the IoT Design Principles?
