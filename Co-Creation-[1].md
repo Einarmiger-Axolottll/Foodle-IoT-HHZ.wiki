@@ -18,7 +18,7 @@ In what way Media Break 3 can be eliminated is not considered at this time as it
 
 
 ## Rebound-Effect
-Rebound effects are produces when variable transaction costs shrink. "As the price of a sensing event declines, it becomes more attractive to sense more often." [1] 
+Does not apply, because sensor integration does not play a major role in our use case. Nevertheless, with the enhancement of the use case the hardware cost are increasing (fixed cost).
 
 ## High Resolution Sensing
 When sensing is (nearly) free it allows seamless monitoring of all objects of a business process in real time, hence optimal process efficiency can be achieved by reactions in real time. [1]
