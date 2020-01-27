@@ -16,6 +16,7 @@ IoT gives (direct) user feedback and makes processes and conditions visible. It 
 
 ## Predictive Behavior
 
+
 ## IoT as a new kind of measurement method / instrument for business processes
 With the usage of IoT it is easier possible to monitor a system and consequently understand and improve the system or business process by integrating new data. [1]
 
