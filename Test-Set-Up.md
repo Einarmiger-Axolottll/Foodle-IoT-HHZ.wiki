@@ -8,5 +8,5 @@ The focus of our test infrastructure is:
 
 ### Test Set-up
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Test_Set_Up_Iteration_1.png)
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Enjoy_Meal.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Enjoy_the_Meal.png)
 
