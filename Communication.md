@@ -1,7 +1,7 @@
 The following page outlines the different communication mechanisms that are necessary to allow the various embedded systems to work together.
 
 ## High Level Representation
- ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Gesamtüberblick.png)
+ ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Gesamtüberblick2.png)
 
 
 
