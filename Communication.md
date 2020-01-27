@@ -9,9 +9,11 @@ In the high level communication overview portrayed above the typical communicati
 ![](https://s3.eu-central-1.amazonaws.com/knowlegebase-images/070_protocols/020_http/fig1.png)
 [1]
 
+## IFTTT
+IFTTT is responsible for the connection and therefore for the automation of the individual smart home components involved in this use case. IFTTT is a server-based platform that allows users to easily access APIs of supported services. Any service can register to provide dedicated APIs that can be called via IFTTT. For this reason, the vast majority of smart home components can be in some way accessed using this tool. While there are smartphone and desktop clients available, the interaction between the APIs is handled completely on the IFTTT Servers. 
 
 ## Alexa
-Alexa acts as a central element for providing music or videos as a response to the RFID tag being scanned. Alexa is directly integrated into the home network through WiFi and can therefore access the Amazon Voice Service and Amazon web services in the cloud via the open API. Interfaces to other third party systems are established between Amazon webservices and the third party server instance via the provided REST service. 
+Alexa acts as a central element for user interaction by providing music or videos as a response to the RFID tag being scanned. Alexa is directly integrated into the home network through WiFi and can therefore access the Amazon Voice Service and Amazon web services in the cloud via the open API. Interfaces to other third party systems are established between Amazon webservices and the third party server instance via the provided REST service. 
 
 ![](https://devopedia.org/images/article/112/9172.1535733841.jpg)
 [2] 
@@ -46,6 +48,9 @@ The kitchen appliance (e.g. Oven or Food Processor) has a direct connection to t
 
 
 Third party services or devices have the option to access an API on the server, which provides the necessary calls to control the kitchen appliance. 
+
+## Foodle App / Server
+There is no direct interaction between Foodle and the smarthome system. Foodle is responsible for the user interaction throughout the delivery process, up until the point where the user scans the RFID-Tag on the package. At this point a shortcut to IFTTT directly starts the triggers set within the automation platform. 
 
 ### References
 
