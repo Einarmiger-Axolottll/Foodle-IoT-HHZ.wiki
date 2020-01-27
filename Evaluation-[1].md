@@ -14,6 +14,8 @@ Average time of control group 1 (Restaurant): <br>
 Average time of control group 2 (Foodle): <br>
 Difference between both groups: <br>
 
+**The first hypothese was right**.
+
 **2. Hypothese** <br>
 * _We believe that using Foodle DeliveryBox with an NFC Tag provides users the same experience like in a restaurant. We know we are right when 20 users test our solution and 13 users confirm this._
 
