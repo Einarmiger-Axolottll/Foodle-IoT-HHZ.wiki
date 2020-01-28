@@ -12,10 +12,10 @@ Foodle avoids the following Media Breaks: 1, 2, 4, 5, 6, 7 <br>
 In what way Media Break 3 can be eliminated is not considered at this time as it is dependent on a third party provider.
 
 ## Rebound-Effect
-
+In our IoT use case, the rebound effect applies because we embed several sensors. The special aspect is that the sensors can only be used by integrating additional hardware, because that is where they are embedded. Therefore the (hardware) costs increase overall, although the variable (sensor) transaction costs decrease.
 
 ## High Resolution Sensing
-When sensing is (nearly) free it allows seamless monitoring of all objects of a business process in real time, hence optimal process efficiency can be achieved by reactions in real time. [1]
+With the use of our Foodle IoT application, it is possible to continuously monitor the integrated devices in real time and continuously record their status, such as whether the light in the dining room is on or for hw long the oven has been preheating.
 
 ## IoT Value Driver
 #### Machine-to-Machine (M2M)
@@ -33,11 +33,6 @@ Through the IoT enabled connection between the FoodleBox, FoodleApp and the oven
 Through the FoodleApp, the user is no longer dependent on, for example, the opening hours of his favorite Italian restaurant and he can still manage to experience a restaurant atmosphere anytime at home. Additionally, the experience can be increasingly personalized.
 
 ## The Internet of Things‐Products‐Services Logic
-From an abstract perspective the logic of Internet of Things Business Models can be summarized to a simple formula: The Internet of Things-Products-Services Logic.
-The value of an IoT solution is achieved by merging a physical product with a digital service. [2] 
+ 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischformel.jpg)
-
-### References <br>
-`[1] Fleisch, E. (2010, January). What is the Internet of Things? An Economic Perspective. Auto-ID Labs White Paper` <br>
-`[2] Fleisch, E., Weinberger, M. & Wortmann, F. (2014, August). Business Models and the Internet of Things. Bosch IoT Lab White Paper` <br>
