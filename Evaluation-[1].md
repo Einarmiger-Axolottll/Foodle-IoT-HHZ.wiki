@@ -32,6 +32,8 @@ The main criticism from the user feedback was that too many manual steps of food
 **The second hypothese was wrong**. <br>
 
 <br>
+<br>
+
 ## Check of IoT Design principles 
 Does our IoT application fulfil the IoT Design Principles?
 * _Invisibility_
