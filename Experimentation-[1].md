@@ -9,7 +9,11 @@ We believe that using Foodle DeliveryBox with a NFC Tag provides users the same 
 
 ## Data collection
 Duration 
-- Time on preset itinerary (both ways) <br>
-
+- Whole process --> Time on preset itinerary (both ways) <br>
+Quality
+- Food
+Restaurant Feeling
+- Music
+- Light
+- Convenience
 Interviews with users
-- Restaurant Feeling (music, light)
