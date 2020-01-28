@@ -2,10 +2,10 @@ In the experimentation phase we want to understand the users’ interaction and 
 
 ## Hypotheses
 **1. Hypothese** <br>
-We believe that using a Foodle DeliveryBox with a NFC Tag and a smart key saves time eating at home in comparison to a visit in a restaurant. We know we are right when time saving for users is on average 30%.
+We believe that using a Foodle DeliveryBox with a NFC Tag and a smart key saves time eating at home in comparison to a visit in a restaurant. We know we are right when time saving for users is on average 40%.
 
 **2. Hypothese** <br>
-We believe that using Foodle DeliveryBox with a NFC Tag and a smart key provides users the same experience like in a restaurant. We know we are right when 20 users test our solution and 15 users confirm this.
+We believe that using Foodle DeliveryBox with a NFC Tag and a smart key provides users the same experience like in a restaurant. We know we are right when 20 users test our solution and 13 users confirm this.
 
 ## Data collection
 Duration 
