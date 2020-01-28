@@ -21,4 +21,4 @@ Restaurant Feeling
 
 Interviews with users
 
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Couching.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Couching.jpg)
