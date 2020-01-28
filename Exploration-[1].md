@@ -5,6 +5,5 @@ The artifacts of the exploration phase are:
 2) Test Set-Up
 3) Prototype Mock-Up
 
-### Steffi and Yara --> Our User Story Mapping Dream Team :-)
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/IMG_3318.jpg)
 
