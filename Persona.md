@@ -7,3 +7,6 @@ We created two Personas to show the different users´ needs and expectations.
 
 ### Jana & Pascal - The couple who wants time together with fresh and "self-made" food.
 ![](https://user-images.githubusercontent.com/11192345/72895469-bc41db80-3d1d-11ea-83a3-8d394c6861b2.jpg)
+
+### References <br>
+`[1] https://www.romanpichler.com/tools/the-persona-template/
