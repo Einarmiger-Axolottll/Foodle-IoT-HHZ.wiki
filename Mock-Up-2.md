@@ -7,4 +7,4 @@ With 'Connect' you can connect the Foodle App with an array of different devices
 
 What comes additionally into the App and the specific use case, also shown in the video, is the connection of a NUKI door lock. That enables the Foodle Delivery Service access to home within a defined 30 minutes time window at pre-determined delivery time. 
 
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Connect_Apps.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Nuki.png)
