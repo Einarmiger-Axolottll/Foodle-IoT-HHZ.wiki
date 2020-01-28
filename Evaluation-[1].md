@@ -5,13 +5,19 @@ In the evaluation phase we evaluate the results gained in the experimentation ph
 * _We believe that using a Foodle DeliveryBox with an NFC Tag saves time eating at home in comparison to a visit in a restaurant. We know we are right when time saving for users is on average 20%._
 
 We split the subjects into two user test groups. We measure the time each user needs on the preset itinerary as outlined below: <br>
-**Restaurant way:** <br>
-Office → Restaurant → Order - Eat → Home → Finish <br>
-**Foodle way:** <br>
+Restaurant way:<br>
+Office → Restaurant → Order → Eat → Home → Finish <br>
+Foodle way:<br>
 Office → Home (in meantime start kitchen by App) → arrive home and put food into oven → wait for food to finish → Eat → Finish 
 
-Average time of control group 1 (Restaurant): <br>
+**Restaurant way:** <br>
+The data collection for the way from the restaurant to the home was not done by actively measuring the time needed by the users, but by asking how long a restaurant visit takes on average from the user's perspective. <br>
+Average time of control group 1 (Restaurant): 3 hours <br>
+
+**Foodle way:** <br>
+The data collection for the Foodle way was done by questioning how long it takes on average to get from work to home and how long the favourite food needs in the oven. It is assumed that the FoodleBox will be delivered at the agreed time.
 Average time of control group 2 (Foodle): <br>
+
 Difference between both groups: <br>
 
 **The first hypothese was right**.
