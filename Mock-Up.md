@@ -45,12 +45,12 @@ This is an example of  choices from local Italian food providers.
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Italian_Food.png)
 
 ## Example: Swipe Thai Food
-Or, you fancy Thai Food! 
+Or, you fancy Thai Food! Always a good choice. Yummie!!!
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Thai_Food_Choice.png)
 
 ## Select Meal
-For example, you want to eat Pat Thai tonight, a famous national Thai meal. Swipe to the section 'Ingredients' to have a look into what's inside the meal. Continue to 'Order' if that if your choice of tonight.
+For example, you want to eat Pat Thai tonight, a famous national Thai meal. Swipe to the section 'Ingredients' to have a look into what's inside the meal. Continue to 'Order' if that is your choice of tonight.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Order_Meal.png)
 
@@ -60,11 +60,11 @@ Ingredients will show you what's inside your meal and it shows you any potential
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Ingredients.png)
 
 ## Place Order
-Place the order for your favorite choice, determine for how many people and at what time. Payment will be convenient via Apple Pay, Google Pay or PayPal.Together with the food you will receive via the Tag the ambient condition at home as you like it with light set-up and music. 
+Place the order for your favorite choice, check the price, determine for how many people and at what time you would like to have your meal. Payment can be selected very convenient via Apple Pay, Google Pay and PayPal. Together with the delivered food box you will receive a Tag with programmed ambient condition at home as you like, together with light set-up and music. 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Order.png)
 
 ## Scan Code
-Yes - just scan the Code, the oven and all other pre-set conditions will start. Just Great! 
+Yes - just scan the Code, the rest will start automatically. Ins't this just Great! 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Scan_me.png)
