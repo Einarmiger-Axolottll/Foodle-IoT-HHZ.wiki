@@ -18,6 +18,14 @@ The first network and communication solution for Hue lights listed in the [commu
 
 The external way (via HTPP / TCP / IP) of addressing Hue lights is through the central ZigBee coordinator (See [communication](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Communication)). The role of coordinator for this use-case can be handled directly by the hue bridge or by an Amazon echo model that has a ZigBee hub built in. As the Philips Hue hub is the native solution, the following statement will be focused on this scenario. While one API can be accessed directly via the local network, the other API uses the account-based cloud access to send commands to the Hue installation. For a connection via IFTTT the cloud API will be used. Addressability via the cloud account is provided through unique device IDs. These IDs are assigned and managed by the ZigBee coordinator and are translated to the Network Addresses when receiving a command [3][4].
 
+## Nuki Smart Lock
+The Nuki Smart Lock includes two components. The Bridge and the Smart Lock itsself. Each uses its own method to be adressed by other services. The bridge is connected to the wireless network and therefore can be adressed via its IP-Address in the network. However, as the bridge also needs to be addressed via the cloud application. In order to allow other services to specifically send commands to the bridge, the user-account as well as the bridge ID can be used. The bridge ID is a unique identifier that is married to the user account when the bridge is registered for the first time. 
+
+The communication between the bridge and the smart lock is executed via Bluetooth. During the initial pairing process a manual interaction between the user and the bridge as well as the user and the smart lock is necessary in order to securely establish the connection. When a connection is established between two bluetooth devices, a secret link key is generated and stored in both devices. This link key is used to identify each component in the future and allow the devices to speak to each other. This link key therefore enables the addressability. [5]
+
+
+
+
 ### References
 
 `[1] https://developer.home-connect.com/docs/coffee-maker/supported_programs_and_options`
@@ -28,3 +36,4 @@ The external way (via HTPP / TCP / IP) of addressing Hue lights is through the c
 
 `[4] https://ifttt.com/hue`
 
+`[5] https://graquantum.com/basics-bluetooth-bluetooth-work/
