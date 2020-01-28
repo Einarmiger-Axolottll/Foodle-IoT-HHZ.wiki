@@ -50,10 +50,7 @@ User receives feedback as soon as an action has been successful, e.g. when the s
 7. Paying the bill <br>
 → Payment is made directly when ordering via the preferred payment method in the FoodleApp.
 
-Foodle avoids the following Media Breaks: 1, 2, 4, 5, 6, 7 <br>
-In what way Media Break 3 can be eliminated is not considered at this time as it is dependent on a third party provider.
-
-Haben wir die Medienbrüche gelöst? Wenn ja wie? Und welche Medienbrüche hat unsere Lösung?
+Und welche Medienbrüche hat unsere Lösung?
 
 ## Identified issues
 Which issues have we identified and therefore need to be solved within the next iteration?
