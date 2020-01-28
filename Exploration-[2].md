@@ -7,5 +7,5 @@ The artifacts of the exploration phase are:
 2) Test Set-Up
 3) Prototype Mock-Up
 
-
-Brainstorm.jpg
+## The Brainstorm Team bites through the second exploration
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Brainstorm.jpg)
