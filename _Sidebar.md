@@ -37,7 +37,8 @@
 #### [Outlook](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Outlook)
 
 ## Video
-#### [Video](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
+#### [Video Iteration 1](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Video-Iteration-1)
+#### [Video Iteration 2](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Video-Iteration-2)
 
 ## Presentation
-#### [Presentation](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/)
+#### [Presentation](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Presentation)
