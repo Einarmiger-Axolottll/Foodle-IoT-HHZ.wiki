@@ -1,17 +1,16 @@
 Elevator pitch is an expression used to describe a brief speech that outlines an idea for a product, service or project. The name comes from the notion that the speech should be delivered in the short time period of an elevator ride, usually 20-60 seconds.
 
 ### For       
-Fahrradbesitzer
+Busy & unexperienced foodies 
 
 ### Who
-Verfügbarkeit & langlebigen Werterhalt des Fahrrads
-sicherstellen wollen
+want fresh cooked food at home without cooking on their own and with a suitable restaurant atmosphere 
 
 ### The
-„Foodle“-App
+„FoodleApp"
 
 ### Is a
-a mobile Application 
+a mobile application and digital service
 
 ### That
 die regelmäßige Wartung unterstützt
@@ -20,4 +19,4 @@ die regelmäßige Wartung unterstützt
 herkömmliche Fahrrad-Handbücher
 
 ### Project
-„CheckMyBike“ eine bequeme & automatische Überwachung der Wartungsaktivitäten.
+„Foodle“ eine bequeme & automatische Überwachung der Wartungsaktivitäten.
