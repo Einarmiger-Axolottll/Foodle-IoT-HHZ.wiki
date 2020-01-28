@@ -15,10 +15,10 @@ The data collection for the way from the restaurant to the home was not done by 
 Average time of control group 1 (Restaurant): 3 hours <br>
 
 **Foodle way:** <br>
-The data collection for the Foodle way was done by questioning how long it takes on average to get from work to home and how long the favourite food needs in the oven. It is assumed that the FoodleBox will be delivered at the agreed time.
-Average time of control group 2 (Foodle): <br>
+The data collection for the Foodle way was done by questioning how long it takes on average to get from work to home and how long the favourite food needs in the oven. It is assumed that the FoodleBox will be delivered at the agreed time. <br>
+Average time of control group 2 (Foodle): 2 hours <br>
 
-Difference between both groups: <br>
+Difference between both groups: 33% <br>
 
 **The first hypothese was right**.
 <br>
