@@ -13,10 +13,10 @@ want fresh cooked food at home without cooking on their own and with a suitable 
 a mobile application and digital service
 
 ### That
-die regelmäßige Wartung unterstützt
+allows a home-cooked meal in a fitting atmosphere without ever swinging the cooking spoon themselves nor waiting hours for the meal
 
 ### Unlike
-herkömmliche Fahrrad-Handbücher
+during a classic restaurant visit. 
 
 ### Project
-„Foodle“ eine bequeme & automatische Überwachung der Wartungsaktivitäten.
+„Foodle“ an easy way spending quality time at home.
