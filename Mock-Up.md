@@ -9,6 +9,7 @@ Therefore, please go through the following Steps:
 
 ## Log In
 The entry point for the App is the Log-in Function. Straight forward and not different than any other App.
+The Foodle App automatically connects with IFTTT (If This Then That) to enable IFTTT's provided services.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Log_In.png)
 
@@ -28,7 +29,7 @@ This section gives access to control the selected Kitchen Applications. In this 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Control.png)
 
 ## Current Location (Geo Fencing)
-The category 'Current Location' will help you to check your current position within your city and request the estimated time required until being at home.  
+The category 'Current Location' will help you to check your current position within your city and request the estimated time required until being at home. It also supports the Kitchen Control Services. For instance the Foodle App will calculate estimated time of arrival at home to warm-up the oven in advance and thus reduce the waiting time at home.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Geo_Fencing.png)
 
