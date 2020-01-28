@@ -42,15 +42,13 @@ User receives feedback as soon as an action has been successful, e.g. when the s
 1. Making table booking by phone (Not when making reservation online) <br>
 → Irrelevant within the Foodle solution, as table reservation is no longer required.
 2. Ordering food with a physical menu <br>
-→ Both selection and ordering is done directly in the Foodle App.
+→ Both selection and ordering is done directly in the FoodleApp.
 3. Taking orders with a physical notebook (Not when using a digital device) <br>
-→ Order is made available to the supplier on the Foodle platform.
-5. Matching prepared meal to table order <br>
-→ 
+→ Order is made available to the supplier on the Foodle platform. 
 6. Preparing the table bill <br>
-→
+→ Prices for offered meals are stored directly in the FoodleApp by the supplier.
 7. Paying the bill <br>
-→
+→ Payment is made directly when ordering via the preferred payment method in the FoodleApp.
 
 Foodle avoids the following Media Breaks: 1, 2, 4, 5, 6, 7 <br>
 In what way Media Break 3 can be eliminated is not considered at this time as it is dependent on a third party provider.
