@@ -37,7 +37,11 @@ Does our IoT application fulfil the IoT Design Principles?
 User receives feedback as soon as an action has been successful, e.g. when the scan of the RFID tag has worked or the meal is prepared. 
 
 ## Media Breaks
-Which media breaks do we solve
+### Elimination of Media Breaks Iteration 1
+1. Transmission of the order information to the supplier.
+2. Transmission of the delivery information to the FoodleApp.
+3. Scanning the NFC tag on the supplied FoodleBox to adopt the settings for the Smart Home & Kitchen devices. <br>
+
 
 ## Identified issues
 Which issues have we identified and therefore need to be solved within the next iteration?
