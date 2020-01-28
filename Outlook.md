@@ -7,6 +7,6 @@ Therefore, the outlook for iteration 3 may include the following user stories:
 - As a user I want to register on the Foodle portal with my email address.
 - As a user I want to register on the Foodle portal with my social media account.
 - As a user I want to connect my wearable with the Foodle portal.
-- As a user I want to order a meal based on my personalized recommendations.
 - As a user I want a meal matching to my current body status ordered. 
 - As a user I want to get recommendations based on my eating history or seasonal offers.
+- As a user I want to scan the GR-code on the FoodleBox via smartphone.
