@@ -17,6 +17,11 @@ The Main Menu gives options to select food, control the kitchen applications suc
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Main_Menu.png)
 
+## Connect Applications
+With 'Connect' you can connect the Foodle App with an array of different devices such as Apple Watch, Fitness Tracker, Smart Home Devices such as Lights, Temperature, Locks. 
+
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Connect_Apps.png)
+
 ## Kitchen Control
 This section gives access to control the selected Kitchen Applications. In this example you can control the oven and select from a choice of preset cooking set-ups.
 
