@@ -33,6 +33,7 @@ Through the IoT enabled connection between the FoodleBox, FoodleApp and the oven
 Through the FoodleApp, the user is no longer dependent on, for example, the opening hours of his favorite Italian restaurant and he can still manage to experience a restaurant atmosphere anytime at home. Additionally, the experience can be increasingly personalized.
 
 ## The Internet of Things‐Products‐Services Logic
+At Foodle, the IoT business model as a hybrid solution consist of food delivery (physically in a box) and the enrichment through automated food cooking and SmartHome Management (IT-based services).
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischformel.jpg)
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischlogik.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischlogik.jpg)
