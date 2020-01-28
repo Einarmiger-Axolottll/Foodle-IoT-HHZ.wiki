@@ -50,7 +50,7 @@ User receives feedback as soon as an action has been successful, e.g. when the s
 7. Paying the bill <br>
 → Payment is made directly when ordering via the preferred payment method in the FoodleApp.
 
-### Media Breaks of FoodleApp 
+### Media Breaks of FoodleApp after Iteration 1
 1. Transmission of the order information to the supplier.
 2. Transmission of the delivery information to the FoodleApp.
 3. Scanning the NFC tag on the supplied FoodleBox to adopt the settings for the Smart Home & Kitchen devices.
