@@ -33,6 +33,6 @@ Through the IoT enabled connection between the FoodleBox, FoodleApp and the oven
 Through the FoodleApp, the user is no longer dependent on, for example, the opening hours of his favorite Italian restaurant and he can still manage to experience a restaurant atmosphere anytime at home. Additionally, the experience can be increasingly personalized.
 
 ## The Internet of Things‐Products‐Services Logic
- 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischformel.jpg)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischlogik.png)
