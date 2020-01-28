@@ -2,7 +2,8 @@ Based on the lessons-learned from the first iteration, the team brainstormed how
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Brainstorm2.jpg)
 
-Upon giving each team member two votes to select his favourite ideas, the following three points were selected for the second iteration: 
+Upon giving each team member two votes to select his favourite ideas, the following three points were selected for the second iteration. The number of votes has been reduced in comparison to the first brainstorming session because the number of ideas was lower. 
+
 * Automatic Delivery
 * Welcome Ceremony (Music, lights...)
 * Early trigger of cooking process through geofencing
