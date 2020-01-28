@@ -9,4 +9,5 @@ In order to map our idea to the defined personas we set up a value proposition c
 ### References: 
 
 `[1] Osterwalder, Alexander; Pigneur, Yves; Clark, Tim (2010): Business model generation. A handbook for visionaries, game changers, and challengers`
+
 `[2] https://ut11.net/de/blog/der-value-proposition-canvas/`
