@@ -14,7 +14,7 @@ The MVP's goal is to validate the underlying value proposition of the service th
 Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on personalized eating habits and the automatic transmission of cooking settings to the smart kitchen devices. 
 <br>
 
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/User Story Mapping_MVP_I1.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/User%20Story%20Mapping_MVP_I1.png)
 
 ***
 ### References <br>
