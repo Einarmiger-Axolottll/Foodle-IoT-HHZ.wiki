@@ -15,9 +15,18 @@ Average time of control group 2 (Foodle): <br>
 Difference between both groups: <br>
 
 **The first hypothese was right**.
-
+<br>
+<br>
 **2. Hypothese** <br>
-* _We believe that using Foodle DeliveryBox with an NFC Tag provides users the same experience like in a restaurant. We know we are right when 20 users test our solution and 13 users confirm this._
+* _We believe that using Foodle DeliveryBox with an NFC Tag provides users the same experience like in a restaurant. We know we are right when 20 users test our solution and 13 users confirm this._<br>
+
+**The second hypothese was wrong**. <br>
+
+Explanation: 
+The restaurant feeling didn't came up even though the light and music settings helped creating an equivalent ambience. 
+The main criticism from the user feedback was that too many manual steps of food preparation have to be done by the user. Compared to a normal restaurant visit, it was noted that the ingredients should not be put into the smart oven by the user himself, nor should it be necessary to set the table by himself.
+<br>
+<br>
 
 ## Check of IoT Design principles 
 Does our IoT application fulfil the IoT Design Principles?
