@@ -21,5 +21,5 @@ Restaurant Feeling
 
 Interviews with users
 
-## Working hard ... 
+## Collecting & discussing what we have experienced so far ... 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Couching.jpg)
