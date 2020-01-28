@@ -45,6 +45,8 @@ User receives feedback as soon as an action has been successful, e.g. when the s
 → Both selection and ordering is done directly in the FoodleApp.
 3. Taking orders with a physical notebook (Not when using a digital device) <br>
 → Order is made available to the supplier on the Foodle platform. 
+4. Transferring order from system to kitchen (Not when using a digital device)
+5. Matching prepared meal to table order
 6. Preparing the table bill <br>
 → Prices for offered meals are stored directly in the FoodleApp by the supplier.
 7. Paying the bill <br>
@@ -62,3 +64,5 @@ Media Break 1 and 2 can not be eliminated at this time as they are dependent on 
 Which issues have we identified and therefore need to be solved within the next iteration?
 * Too many manual steps for user to order his meal?
 * The restaurant feeling is not there yet?
+
+Identified Media Breaks and Issues of the FoodleApp after Iteration 1 are considered in the Co Creation Phase of Iteration 2.
