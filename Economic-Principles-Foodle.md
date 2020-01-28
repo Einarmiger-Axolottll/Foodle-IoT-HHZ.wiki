@@ -9,7 +9,7 @@
 7. Paying the bill
 
 With the FoodleApp Iteration 1 we are aiming to avoid the following Media Breaks: 1, 2, 3, 6, 7 <br>
-In what way Media Break 4 and 5 can be eliminated is not considered at this time as it is dependent on a third party provider.
+In what way Media Break 4 and 5 can be eliminated is not considered at this time as they are dependent on a third party provider.
 
 ## Rebound-Effect
 In our IoT use case, the rebound effect applies because we embed several sensors. The special aspect is that the sensors can only be used by integrating additional hardware, because that is where they are embedded. Therefore the (hardware) costs increase overall, although the variable (sensor) transaction costs decrease.
