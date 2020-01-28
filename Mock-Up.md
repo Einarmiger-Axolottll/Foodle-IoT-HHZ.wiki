@@ -15,7 +15,7 @@ More information about IFTTT can be found here: https://ifttt.com/discover
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Log_In.png)
 
 ## Main Menu
-The Main Menu gives options to select food, control the kitchen applications such as oven and thermo mix, control the ambient house conditions such as lightning and select music.
+The Main Menu provides you options to select all sorts of different food, control the kitchen applications such as oven and thermo mix, control the smart home conditions such as lightning, heating and select music.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Main_Menu.png)
 
