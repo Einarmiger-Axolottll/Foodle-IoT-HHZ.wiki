@@ -10,6 +10,7 @@ Therefore, please go through the following Steps:
 ## Log In
 The entry point for the App is the Log-in Function. Straight forward and not different than any other App.
 The Foodle App automatically connects with IFTTT (If This Then That) to enable IFTTT's provided services.
+More information about IFTTT can be found here: https://ifttt.com/discover  
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Log_In.png)
 
