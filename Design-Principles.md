@@ -15,3 +15,7 @@ The principle of manual override means that a user intervention overwrites the a
 This principle reflects the balance act between the invisible technology and traceability of behaviour. The invisibility must not go so far that system states are no longer comprehensible for the user.<br>
 
 The fitting of our solution was checked with regards to these design principles in the evaluation phase.
+
+***
+### References <br>
+`[1] https://kfrusrv2.reutlingen-university.de/moodle/login/` <br>
