@@ -3,7 +3,7 @@ Outlook for further iterations.
 - Testing with more users?
 
 We agreed to focus on the IoT embedded restaurant replicator for the first two iterations of our use case. 
-Therefore, the outlook for iteration 3 includes may include the following user stories:
+Therefore, the outlook for iteration 3 may include the following user stories:
 - As a user I want to register on the Foodle portal with my email address.
 - As a user I want to register on the Foodle portal with my social media account.
 - As a user I want to connect my wearable with the Foodle portal.
