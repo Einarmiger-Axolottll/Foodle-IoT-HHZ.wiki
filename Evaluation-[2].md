@@ -8,9 +8,9 @@ We split the subjects into two user test groups. We measure the time each user n
 **Restaurant way:** <br>
 Office → Restaurant → Order - Eat → Home → Finish <br>
 **Foodle way:** <br>
-Office → Home (in meantime start kitchen by App) → arrive home and put food into oven → wait for food to finish → Eat → Finish 
+Office → Home (in meantime start kitchen by App & delivery service comes into House/Kitchen and puts food into oven) → arrive and food is ready → Eat → Finish
 
-Average time of control group 1 (Restaurant): <br>
+Average time of control group 1 (Restaurant) data from Iteration1: <br>
 Average time of control group 2 (Foodle): <br>
 Difference between both groups: <br>
 
