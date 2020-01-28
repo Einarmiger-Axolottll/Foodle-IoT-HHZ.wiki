@@ -38,7 +38,24 @@ Does our IoT application fulfil the IoT Design Principles?
 User receives feedback as soon as an action has been successful, e.g. when the scan of the RFID tag has worked or the meal is prepared. 
 
 ## Media Breaks
-Which media breaks do we solve
+### Elimination of initial Media Breaks 
+1. Making table booking by phone (Not when making reservation online) <br>
+→ Irrelevant within the Foodle solution, as table reservation is no longer required.
+2. Ordering food with a physical menu <br>
+→ Both selection and ordering is done directly in the Foodle App.
+4. Transferring order from system to kitchen (Not when using a digital device) <br>
+→ 
+5. Matching prepared meal to table order <br>
+→
+6. Preparing the table bill <br>
+→
+7. Paying the bill <br>
+→
+
+Foodle avoids the following Media Breaks: 1, 2, 4, 5, 6, 7 <br>
+In what way Media Break 3 can be eliminated is not considered at this time as it is dependent on a third party provider.
+
+Haben wir die Medienbrüche gelöst? Wenn ja wie? Und welche Medienbrüche hat unsere Lösung?
 
 ## Identified issues
 Which issues have we identified and therefore need to be solved within the next iteration?
