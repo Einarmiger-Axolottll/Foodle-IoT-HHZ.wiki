@@ -72,3 +72,6 @@ Which issues have we identified and therefore need to be solved within the next 
 * The restaurant feeling is not there yet?
 
 Identified Media Breaks and Issues of the FoodleApp after Iteration 1 are considered in the Co-Creation Phase of Iteration 2.
+
+## Collecting & discussing what we have experienced so far ... 
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Couching.jpg)
