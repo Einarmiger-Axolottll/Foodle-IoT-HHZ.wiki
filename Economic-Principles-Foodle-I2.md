@@ -1,18 +1,4 @@
 ## Media Breaks
-### Elimination of initial Media Breaks 
-1. Making table booking by phone (Not when making reservation online) <br>
-→ Irrelevant within the Foodle solution, as table reservation is no longer required.
-2. Ordering food with a physical menu <br>
-→ Both selection and ordering is done directly in the FoodleApp.
-3. Taking orders with a physical notebook (Not when using a digital device) <br>
-→ Order is made available to the supplier on the Foodle platform. 
-4. Transferring order from system to kitchen (Not when using a digital device)
-5. Matching prepared meal to table order
-6. Preparing the table bill <br>
-→ Prices for offered meals are stored directly in the FoodleApp by the supplier.
-7. Paying the bill <br>
-→ Payment is made directly when ordering via the preferred payment method in the FoodleApp.
-
 ### Media Breaks of FoodleApp after Iteration 1
 1. Transmission of the order information to the supplier.
 2. Transmission of the delivery information to the FoodleApp.
