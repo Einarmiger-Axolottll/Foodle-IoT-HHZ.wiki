@@ -76,6 +76,7 @@ The fitting of our solution was checked with regards to these design principles 
 → Payment is made directly when ordering via the preferred payment method in the FoodleApp.
 
 ### Media Breaks of FoodleApp after Iteration 1
+During the course of Iteration 1 we are identified the following new Media Breaks of Foodle.
 1. Transmission of the order information to the supplier.
 2. Transmission of the delivery information to the FoodleApp.
 3. Scanning the NFC tag on the supplied FoodleBox to adopt the settings for the Smart Home & Kitchen devices.
