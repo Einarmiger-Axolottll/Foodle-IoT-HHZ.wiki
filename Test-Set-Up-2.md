@@ -4,8 +4,8 @@ In the second iteration we slightly changed the test scenario based on our findi
 The focus of our second test infrastructure is:
 
 ### Preparation
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Test_Set_Up__Preparation_Iteration_1.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Test_Set_Up__Preparation_Iteration_2.png)
 
 ### Test Set-up
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Test_Set_Up_Iteration_1.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Test_Set_Up_Iteration_2.png)
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Enjoy_the_Meal.png)
