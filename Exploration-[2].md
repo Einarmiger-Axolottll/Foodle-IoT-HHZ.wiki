@@ -6,3 +6,6 @@ The artifacts of the exploration phase are:
 1) User Story Mapping
 2) Test Set-Up
 3) Prototype Mock-Up
+
+
+Brainstorm.jpg
