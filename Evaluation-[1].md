@@ -43,10 +43,10 @@ User receives feedback as soon as an action has been successful, e.g. when the s
 → Irrelevant within the Foodle solution, as table reservation is no longer required.
 2. Ordering food with a physical menu <br>
 → Both selection and ordering is done directly in the Foodle App.
-4. Transferring order from system to kitchen (Not when using a digital device) <br>
-→ 
+3. Taking orders with a physical notebook (Not when using a digital device) <br>
+→ Order is made available to the supplier on the Foodle platform.
 5. Matching prepared meal to table order <br>
-→
+→ 
 6. Preparing the table bill <br>
 →
 7. Paying the bill <br>
