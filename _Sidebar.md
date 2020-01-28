@@ -28,6 +28,7 @@
 
 ## Iteration 2
 #### [Co-Creation [2]](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Co-Creation-[2])
+* [Economic Principles Foodle](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Economic-Principles-Foodle-I2)<br>
 #### [Exploration [2]](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Exploration-[2])
 * [User Story Mapping I2](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/User-Story-Mapping-Iteration-2)
 * [Test Set-Up](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Test-Set-Up-2)
