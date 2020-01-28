@@ -41,7 +41,7 @@ Does our IoT application fulfil the IoT Design Principles?
 * _Manual Override_
 
 * _Feedback_ <br>
-User receives feedback as soon as an action has been successful, e.g. when the scan of the RFID tag has worked or the meal is prepared. 
+User receives feedback as soon as an action has been successful, e.g. when the scan of the NFC tag has worked or the meal is prepared. 
 
 The fundamental idea of IoT is to embed smart objects (devices with sensors and communication technologies) in our environment.
 The device as such is still fully recognizable and usable but has additional benefits for the user due to the embedded computer:
