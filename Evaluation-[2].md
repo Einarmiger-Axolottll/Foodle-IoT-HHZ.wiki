@@ -41,9 +41,9 @@ User receives feedback as soon as an action has been successful, e.g. when the s
 1. Transmission of the order information to the supplier.
 2. Transmission of the delivery information to the FoodleApp.
 3. Scanning the NFC tag on the supplied FoodleBox to adopt the settings for the Smart Home & Kitchen devices. <br>
-→
+→ 
 
-### Media Breaks of Foodle Iteration 2
+### Media Breaks of Foodle after Iteration 2
 1. Transmission of the order information to the supplier.
 2. Transmission of the delivery information to the FoodleApp.
 
