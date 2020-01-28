@@ -50,7 +50,7 @@ The kitchen appliance (e.g. Oven or Food Processor) has a direct connection to t
 Third party services or devices have the option to access an API on the server, which provides the necessary calls to control the kitchen appliance. 
 
 ## Foodle App / Server
-There is no direct interaction between Foodle and the smarthome system. Foodle is responsible for the user interaction throughout the delivery process, up until the point where the user scans the RFID-Tag on the package. At this point a shortcut to IFTTT directly starts the triggers set within the automation platform. 
+There is no direct interaction between Foodle and the smarthome system. Foodle is responsible for the user interaction throughout the delivery process, up until the point where the user scans the NFC-Tag on the package. At this point a shortcut to IFTTT directly starts the triggers set within the automation platform. 
 
 ### References
 
