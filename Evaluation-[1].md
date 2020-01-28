@@ -55,7 +55,8 @@ User receives feedback as soon as an action has been successful, e.g. when the s
 2. Transmission of the delivery information to the FoodleApp.
 3. Scanning the NFC tag on the supplied FoodleBox to adopt the settings for the Smart Home & Kitchen devices.
 
-
+With the FoodleApp Iteration 2 we are aiming to avoid the following Media Break: 3 <br>
+Media Break 1 and 2 can not be eliminated at this time as they are dependening on a third party provider.
 
 ## Identified issues
 Which issues have we identified and therefore need to be solved within the next iteration?
