@@ -8,8 +8,12 @@ We believe that using a Foodle DeliveryBox with a NFC Tag and a smart key saves 
 We believe that using Foodle DeliveryBox with a NFC Tag and a smart key provides users the same experience like in a restaurant. We know we are right when 20 users test our solution and 13 users confirm this.
 
 ## Data collection
-Duration 
-- Time on preset itinerary (both ways) <br>
-
+Duration <br>
+- Whole process --> Time on preset itinerary (both ways) <br>
+Quality <br>
+- Food <br>
+Restaurant Feeling <br>
+- Music
+- Light
+- Convenience <br>
 Interviews with users
-- Restaurant Feeling (music, light, ingredients are put by someone else into smart oven)
