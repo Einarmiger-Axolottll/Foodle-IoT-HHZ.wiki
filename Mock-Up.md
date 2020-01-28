@@ -1,4 +1,4 @@
-## Description of the User Journey with Foodle App as IoT-Interface
+## Description of the Foodle App as IoT-Interface
 
 The interactive Foodle App can also be viewed on InVision App Mock-Up. 
 Therefore, please go through the following Steps:
