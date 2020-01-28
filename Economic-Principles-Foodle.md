@@ -11,8 +11,6 @@
 Foodle avoids the following Media Breaks: 1, 2, 4, 5, 6, 7 <br>
 In what way Media Break 3 can be eliminated is not considered at this time as it is dependent on a third party provider.
 
-
-
 ## Rebound-Effect
 Does not apply, because sensor integration does not play a major role in our use case. Nevertheless, with the enhancement of the use case the hardware cost are increasing (fixed cost).
 
@@ -21,13 +19,12 @@ When sensing is (nearly) free it allows seamless monitoring of all objects of a 
 
 ## IoT Value Driver
 #### Machine-to-Machine (M2M)
-IoT Technology detects and identifies objects as parties to the process. It allows securing integrity, product origin and access control.
-Therefore for example cost of process failure due to fraud are reduced and process efficiency and effectiveness are increased. [1]
+The oven and the appropriate music an light selection by the integrated smart devices are identified as process participants by IoT technology and managed as a holistic business systems in the process.
 #### Integration of User
-IoT gives (direct) user feedback and makes processes and conditions visible. It can also affect the user's behavior. Hence, the added value for the user consists of increasing convenience and entertainment and helps to improve life and act responsible in many different ways. [1]
+The app and any error messages, for example when scanning the NFC tag, provide the user with direct feedback. The flashing of the light devices signals the status of the finished meal. All in all, our IoT application thus enables effective meal preparation similar to a restaurant experience.
 
 ## Predictive Behavior
-Since humans are creatures of habit trends among their behavior patterns can be discovered. Predictive behavior describes forecast on certain behavior based on data input and analysis. [1]
+With the app, the order history can be taken into account for future orders and, for example, automatically make suggestions for meals on certain days or at specific times of the day. At present, however, this intelligence based on the analysis of order data is not (yet) the focus go our use case and is therefore considered more as an outlook.
 
 ## IoT as a new kind of measurement method / instrument for business processes
 With the usage of IoT it is easier possible to monitor a system and consequently understand and improve the system or business process by integrating new data. [1]
