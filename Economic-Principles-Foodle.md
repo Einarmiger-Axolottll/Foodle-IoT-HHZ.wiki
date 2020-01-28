@@ -12,7 +12,7 @@ Foodle avoids the following Media Breaks: 1, 2, 4, 5, 6, 7 <br>
 In what way Media Break 3 can be eliminated is not considered at this time as it is dependent on a third party provider.
 
 ## Rebound-Effect
-Does not apply, because sensor integration does not play a major role in our use case. Nevertheless, with the enhancement of the use case the hardware cost are increasing (fixed cost).
+
 
 ## High Resolution Sensing
 When sensing is (nearly) free it allows seamless monitoring of all objects of a business process in real time, hence optimal process efficiency can be achieved by reactions in real time. [1]
@@ -27,10 +27,10 @@ The app and any error messages, for example when scanning the NFC tag, provide t
 With the app, the order history can be taken into account for future orders and, for example, automatically make suggestions for meals on certain days or at specific times of the day. At present, however, this intelligence based on the analysis of order data is not (yet) the focus go our use case and is therefore considered more as an outlook.
 
 ## IoT as a new kind of measurement method / instrument for business processes
-With the usage of IoT it is easier possible to monitor a system and consequently understand and improve the system or business process by integrating new data. [1]
+Through the IoT enabled connection between the FoodleBox, FoodleApp and the oven, the latter is triggered and monitored with the optimal settings for the expected meal. Consequently, the process of (automatic) meal preparation is made more effective.
 
 ## IoT generates new information for business decisions or enables new behavior in business processes
-New and multiple data can be put into context to generate more accurate conclusions and influence decision making.[1]
+Through the FoodleApp, the user is no longer dependent on, for example, the opening hours of his favorite Italian restaurant and he can still manage to experience a restaurant atmosphere anytime at home. Additionally, the experience can be increasingly personalized.
 
 ## The Internet of Things‐Products‐Services Logic
 From an abstract perspective the logic of Internet of Things Business Models can be summarized to a simple formula: The Internet of Things-Products-Services Logic.
