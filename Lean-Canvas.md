@@ -1,1 +1,1 @@
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Lean_Canvas.png)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Lean_Canvas_I1.png)
