@@ -32,7 +32,6 @@
 * [User Story Mapping I2](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/User-Story-Mapping-Iteration-2)
 * [Test Set-Up](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Test-Set-Up-2)
 * [Mock Up](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Mock-Up-2)
-* [Foodle App](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Foodle-App-2)
 #### [Experimentation [2]](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Experimentation-[2])
 #### [Evaluation [2]](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Evaluation-[2])
 #### [Outlook](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Outlook)
