@@ -1,1 +1,1 @@
-https://youtu.be/UC87j2zOXUU
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/https://youtu.be/UC87j2zOXUU/0.jpg)](https://youtu.be/UC87j2zOXUU "Video Title")
