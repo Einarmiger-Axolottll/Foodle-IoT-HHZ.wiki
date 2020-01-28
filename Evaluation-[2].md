@@ -1,0 +1,45 @@
+In the evaluation phase we evaluate the results gained in the experimentation phase and check our hypotheses. Identified issues will be handled within the next iteration.
+
+## Validation of Hypotheses
+**1. Hypothese** <br> 
+* _We believe that using a Foodle DeliveryBox with a NFC Tag and a smart key saves time eating at home in comparison to a visit in a restaurant. We know we are right when time saving for users is on average 30%._
+
+We split the subjects into two user test groups. We measure the time each user needs on the preset itinerary as outlined below: <br>
+**Restaurant way:** <br>
+Office → Restaurant → Order - Eat → Home → Finish <br>
+**Foodle way:** <br>
+Office → Home (in meantime start kitchen by App) → arrive home and put food into oven → wait for food to finish → Eat → Finish 
+
+Average time of control group 1 (Restaurant): <br>
+Average time of control group 2 (Foodle): <br>
+Difference between both groups: <br>
+
+**The first hypothese was right**.
+<br>
+<br>
+**2. Hypothese** <br>
+* _We believe that using Foodle DeliveryBox with a NFC Tag and a smart key provides users the same experience like in a restaurant. We know we are right when 20 users test our solution and 15 users confirm this_<br>
+
+**The second hypothese was ??**. <br>
+
+Explanation: 
+XYZ.
+<br>
+<br>
+
+## Check of IoT Design principles 
+Does our IoT application fulfil the IoT Design Principles?
+* _Invisibility_
+
+* _Manual Override_
+
+* _Feedback_ <br>
+User receives feedback as soon as an action has been successful, e.g. when the scan of the RFID tag has worked or the meal is prepared. 
+
+## Media Breaks
+Which media breaks do we solve
+
+## Identified issues
+Which issues have we identified and therefore need to be solved within the next iteration?
+* Too many manual steps for user to order his meal?
+* The restaurant feeling is not there yet?
