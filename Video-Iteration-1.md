@@ -1,1 +1,1 @@
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/https://youtu.be/UC87j2zOXUU/0.jpg)](https://youtu.be/UC87j2zOXUU "Video Title")
+[![Everything Is AWESOME](https://img.youtube.com/vi/UC87j2zOXUU/0.jpg)](https://youtu.be/UC87j2zOXUU "IoT Iteration 1")
