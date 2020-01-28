@@ -8,7 +8,7 @@
 6. Preparing the table bill
 7. Paying the bill
 
-Foodle avoids the following Media Breaks: 1, 2, 3, 6, 7 <br>
+With the FoodleApp Iteration 1 we are aiming to avoid the following Media Breaks: 1, 2, 3, 6, 7 <br>
 In what way Media Break 4 and 5 can be eliminated is not considered at this time as it is dependent on a third party provider.
 
 ## Rebound-Effect
