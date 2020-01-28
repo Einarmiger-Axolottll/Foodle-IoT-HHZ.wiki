@@ -1,25 +1,11 @@
 ## Media Breaks
-### Media Breaks of FoodleApp after Iteration 1
+### Media Breaks of Foodle after Iteration 1
 1. Transmission of the order information to the supplier.
 2. Transmission of the delivery information to the FoodleApp.
 3. Scanning the NFC tag on the supplied FoodleBox to adopt the settings for the Smart Home & Kitchen devices.
 
-With the FoodleApp Iteration 2 we are aiming to avoid the following Media Break: 3 <br>
+With the Foodle Iteration 2 we are aiming to avoid the following Media Break: 3 <br>
 Media Break 1 and 2 can not be eliminated at this time as they are dependent on a third party provider.
-
-
-## Media Breaks
-#### Identified Media Breaks during a common restaurant visit:
-1. Making table booking by phone (Not when making reservation online)
-2. Ordering food with a physical menu
-3. Taking orders with a physical notebook (Not when using a digital device)
-4. Transferring order from system to kitchen (Not when using a digital device)
-5. Matching prepared meal to table order
-6. Preparing the table bill
-7. Paying the bill
-
-With the FoodleApp Iteration 1 we are aiming to avoid the following Media Breaks: 1, 2, 3, 6, 7 <br>
-In what way Media Break 4 and 5 can be eliminated is not considered at this time as they are dependent on a third party provider.
 
 ## Rebound-Effect
 In our IoT use case, the rebound effect applies because we embed several sensors. The special aspect is that the sensors can only be used by integrating additional hardware, because that is where they are embedded. Therefore the (hardware) costs increase overall, although the variable (sensor) transaction costs decrease.
