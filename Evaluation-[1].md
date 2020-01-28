@@ -65,4 +65,4 @@ Which issues have we identified and therefore need to be solved within the next 
 * Too many manual steps for user to order his meal?
 * The restaurant feeling is not there yet?
 
-Identified Media Breaks and Issues of the FoodleApp after Iteration 1 are considered in the Co Creation Phase of Iteration 2.
+Identified Media Breaks and Issues of the FoodleApp after Iteration 1 are considered in the Co-Creation Phase of Iteration 2.
