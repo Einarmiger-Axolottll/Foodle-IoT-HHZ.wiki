@@ -21,11 +21,11 @@ Difference between both groups: ~60% <br>
 <br>
 <br>
 **2. Hypothese** <br>
-* _We believe that using Foodle DeliveryBox with a NFC Tag and a smart key provides users the same experience like in a restaurant. We know we are right when 20 users test our solution and 15 users confirm this_<br>
+* _We believe that using Foodle DeliveryBox with a NFC Tag and a smart key provides users the same experience like in a restaurant. We know we are right when 20 users test our solution and 13 users confirm this_<br>
 
-**The second hypothese was ??**. <br>
+15 out of 20 users confirmed our thesis regarding the similarity to the restaurant experience. The integration of the delivery service, which took over the previously necessary manual steps of the user (putting ingredients into the oven, setting the table), as well as the automated start of the preparation process of the meal, almost doubled the user response.
 
-Explanation: 
-XYZ.
+**The second hypothese was right.** <br>
+
 <br>
 <br>
