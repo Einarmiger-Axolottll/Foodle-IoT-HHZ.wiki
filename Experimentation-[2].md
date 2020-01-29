@@ -9,7 +9,7 @@ We believe that using Foodle DeliveryBox with a NFC Tag and a smart key provides
 
 ## Data collection
 Duration 
-- Whole process --> Time on preset itinerary (both ways) <br>
+- Whole process --> Time on preset itinerary (Foodle) <br>
 
 Quality
 - Food <br>
