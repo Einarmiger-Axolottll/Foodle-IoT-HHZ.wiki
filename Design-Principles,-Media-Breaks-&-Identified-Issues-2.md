@@ -21,6 +21,6 @@ User receives feedback as soon as an action has been successful, e.g. when the s
 The Media Breaks 1 and 2 from the Iteration 1 continue to exist for the time being due to dependencies with the supplier.
 
 ## Identified issues
-Which issues have we identified and therefore need to be solved within the next iteration?
-* Too many manual steps for user to order his meal?
-* The restaurant feeling is not there yet?
+The second iteration showed us some issues and questions which have not yet been addressed: 
+1. The application is only available for smartphones at the moment. People using preferably wearables may experience a lesser customer experience. Our target group is also an intensive user of voice asisstents such as Alexa or Siri. This function is also still not implemented. 
+2. During the meal order the uses gets generic proposition and has to search for the favorite dishes with the search possibility. The system does not yet learn what preferences the user has. 
