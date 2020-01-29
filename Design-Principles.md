@@ -18,4 +18,4 @@ The fitting of our solution was checked with regards to these design principles 
 
 ***
 ### References <br>
-`[1] https://kfrusrv2.reutlingen-university.de/moodle/login/` <br>
+`[1] Decker, C. (2019), Lecture Slides: https://kfrusrv2.reutlingen-university.de/moodle/login/` <br>
