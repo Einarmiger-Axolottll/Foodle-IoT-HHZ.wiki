@@ -6,7 +6,7 @@ We split the subjects into two user test groups. We measure the time each user n
 Restaurant way:<br>
 Office → Restaurant → Order → Eat → Home → Finish <br>
 Foodle way:<br>
-Office → Home (in meantime start kitchen by App) → arrive home and put food into oven → wait for food to finish → Eat → Finish 
+Office → Home → Scan NFC Tag and put food into oven → wait for food to finish → Eat → Finish 
 
 **Restaurant way:** <br>
 The data collection for the way from the restaurant to the home was not done by actively measuring the time needed by the users, but by asking how long a restaurant visit takes on average from the user's perspective. <br>
