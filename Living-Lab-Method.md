@@ -36,7 +36,7 @@ The fourth and final stage consists of evaluating the feedback gained in the exp
 
 ***
 ### References <br>
-`[1] https://kfrusrv2.reutlingen-university.de/moodle/login/` <br>
+`[1] Decker, C. (2019), Lecture Slides: https://kfrusrv2.reutlingen-university.de/moodle/login/` <br>
 `[2] https://enoll.org/about-us/` <br>
 `[3] https://www.ausmt.org/index.php/AUSMT/article/view/134/117` <br>
 `[4] https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf`
