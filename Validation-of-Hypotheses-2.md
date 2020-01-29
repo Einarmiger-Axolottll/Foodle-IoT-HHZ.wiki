@@ -26,6 +26,3 @@ Difference between both groups: ~60% <br>
 15 out of 20 users confirmed our thesis regarding the similarity to the restaurant experience. The integration of the delivery service, which took over the previously necessary manual steps of the user (putting ingredients into the oven, setting the table), as well as the automated start of the preparation process of the meal, almost doubled the user response.
 
 **The second hypothese was right.** <br>
-
-<br>
-<br>
