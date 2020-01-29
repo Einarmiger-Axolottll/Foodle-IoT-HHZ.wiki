@@ -17,6 +17,7 @@ User receives feedback as soon as an action has been successful, e.g. when the s
 ### Media Breaks of Foodle after Iteration 2
 1. Transmission of the order information to the supplier.
 2. Transmission of the delivery information to the FoodleApp. <br>
+<br>
 The Media Breaks 1 and 2 from the Iteration 1 continue to exist for the time being due to dependencies with the supplier.
 
 ## Identified issues
