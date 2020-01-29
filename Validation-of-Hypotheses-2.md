@@ -12,7 +12,7 @@ Office → Home → arrive and food is ready → Eat → Finish
 Average time of control group 1 (Restaurant) data from Iteration1: 3h <br>
 
 **Foodle Way**<br>
-Since the food is already prepared while the user is on his way home, this results in a significant time saving compared to iteration 1, which is pretty much the same amount of time the food would otherwise have taken after the user arrived in the oven.
+Since the food is already prepared while the user is on his way home, this results in a significant time saving compared to iteration 1, which is pretty much the same amount of time the food would otherwise have taken after the user arrived in the oven. <br>
 Average time of control group 2 (Foodle): 1h 15 min<br>
 
 Difference between both groups: ~60% <br>
