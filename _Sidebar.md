@@ -25,6 +25,8 @@
 * [Mock Up](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Mock-Up)
 #### [Experimentation [1]](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Experimentation-[1])
 #### [Evaluation [1]](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Evaluation-[1])
+* [Validation of Hypotheses](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Validation-of-Hypotheses)
+* [Media Breaks & Identified Issues](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Media-Breaks-&-Identified-Issues)
 
 ## Iteration 2
 #### [Co-Creation [2]](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Co-Creation-[2])
@@ -35,6 +37,8 @@
 * [Mock Up](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Mock-Up-2)
 #### [Experimentation [2]](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Experimentation-[2])
 #### [Evaluation [2]](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Evaluation-[2])
+* [Validation of Hypotheses](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Validation-of-Hypotheses-2)
+* [Media Breaks & Identified Issues](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Media-Breaks-&-Identified-Issues-2)
 #### [Outlook](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Outlook)
 
 ## Video
