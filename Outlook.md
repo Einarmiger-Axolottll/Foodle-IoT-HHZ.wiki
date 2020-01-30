@@ -11,11 +11,11 @@ One option is to connect wearables such as Apple iPhone, or Fitness Trackers wit
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/iWatch.png)
 
 Such a solution would enable Foodle to recommend meals based on tracked activities and enable the customer to tailor calorie intake based on activities. 
-
-
+<br>
 
 ### Connect other Apps with Foodle
 Specified nutrition apps such as Yazio can be linked with Foodle. That would enable Foodle to extract tailored the customers' nutrition plans and fine-tune meal recommendations. 
+<br>
 
 
 ### Connect Foodle with Social Media Accounts
