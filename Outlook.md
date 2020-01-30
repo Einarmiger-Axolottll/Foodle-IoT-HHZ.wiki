@@ -6,6 +6,7 @@ Outlook: Ausblick auf weitere Iterationen, wie könnte man Business Model anpass
 - Food Recommendations based on predicted Behaviour
 - Bewertungen
 - Saisonal Recommendation
+
 We agreed to focus on the IoT embedded restaurant replicator for the first two iterations of our use case. 
 Therefore, the outlook for iteration 3 may include the following user stories:
 - As a user I want to register on the Foodle portal with my email address.
