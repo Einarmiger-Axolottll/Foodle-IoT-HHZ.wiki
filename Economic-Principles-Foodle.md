@@ -15,7 +15,7 @@ In what way Media Break 4 and 5 can be eliminated is not considered at this time
 In our IoT use case, the rebound effect applies because we embed several sensors. The special aspect is that the sensors can only be used by integrating additional hardware, because that is where they are embedded. Therefore the (hardware) costs increase overall, although the variable (sensor) transaction costs decrease.
 
 ## High Resolution Sensing
-With the use of our Foodle IoT application, it is possible to continuously monitor the integrated devices in real time and continuously record their status, such as whether the light in the dining room is on or for hw long the oven has been preheating.
+With the use of our Foodle IoT application, it is possible to continuously monitor the integrated devices in real time and continuously record their status, such as whether the light in the dining room is on or for how long the oven has been preheating.
 
 ## IoT Value Driver
 #### Machine-to-Machine (M2M)
