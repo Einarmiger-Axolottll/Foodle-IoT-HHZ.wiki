@@ -20,3 +20,6 @@ Restaurant Feeling
 - Convenience <br>
 
 Interviews with users
+
+
+Couch_2.jpg
