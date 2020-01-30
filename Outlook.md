@@ -17,8 +17,8 @@ Such a solution would enable Foodle to recommend meals based on tracked activiti
 Specified nutrition apps such as Yazio can be linked with Foodle. That would enable Foodle to extract tailored the customers' nutrition plans and fine-tune meal recommendations. 
 <br>
 
-
-### Connect Foodle with Social Media Accounts
+### Link Foodle with Social Media Accounts
+The link of Foodle with Facebook or Instagram will enable to log-in with already set social media accounts and would enable to post and blog experiences directly on social media platforms.
 
 
 ### Receive Saisonal Meal Recommendations
