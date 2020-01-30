@@ -40,15 +40,7 @@ Ausblick auf weitere Iterationen, wie könnte man Business Model anpassen → Be
 - Bewertungen
 - Saisonal Recommendation
 
-We agreed to focus on the IoT embedded restaurant replicator for the first two iterations of our use case. 
-Therefore, the outlook for iteration 3 may include the following user stories:
-- As a user I want to register on the Foodle portal with my email address.
-- As a user I want to register on the Foodle portal with my social media account.
-- As a user I want to connect my wearable with the Foodle portal.
-- As a user I want a meal matching to my current body status ordered. 
-- As a user I want to get recommendations based on my eating history or seasonal offers.
-- Discuss QR-code vs. NFC-Code on the FoodleBox?
-URL: https://www.idsuperstore.com/learning-center/what-are-the-differences-between-nfc-tags-and-qr-codes/
+
 
 ## Outlook based on principles from Fleisch:
 - Since humans are creatures of habit trends among their behavior patterns can be discovered. Predictive behavior describes forecast on certain behavior based on data input and analysis.
