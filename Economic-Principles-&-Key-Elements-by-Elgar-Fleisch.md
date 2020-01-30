@@ -1,4 +1,4 @@
-In the following, the fundamental economic principles are briefly explained, which demonstrate that IoT closes the gap between the physical and the digital world.
+In the following, the fundamental economic principles are briefly explained, which demonstrate that IoT bridges the gap between the physical and the digital world.
 
 ## Media Breaks
 "A real world-to-virtual world media break occurs when a piece of information is transferred from one carrier medium, e.g., a bar code, to another, e.g., a database that serves a warehouse management system. When things become computers, these media breaks, along with their attached costs, fade away." [1]
