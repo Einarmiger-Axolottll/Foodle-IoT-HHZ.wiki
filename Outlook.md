@@ -31,14 +31,6 @@ The link of Foodle with Facebook or Instagram will enable to log-in with already
 
 
 --------------------
-Ausblick auf weitere Iterationen, wie könnte man Business Model anpassen → Bernd: 
-- Extended Restaurant Service at Home?, 
-- iWatch, 
-- Fitness Tracker
-- Link with Yazio
-- Food Recommendations based on predicted Behaviour
-- Bewertungen
-- Saisonal Recommendation
 
 
 
