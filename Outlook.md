@@ -10,7 +10,7 @@ Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on 
 One option is to connect wearables such as Apple iPhone, or Fitness Trackers with the Foodle App.
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/iWatch.png)
 
-Such a solution would enable Foodle to recommend meals based on tracked activities and enable the customer to tailor calorie intake based on activities. 
+Sensors record the environment of the object and the user interactions with the object. Network capabilities enable the networking with other smart objects, the access to internet services or the interaction with people. Such a solution would enable Foodle to recommend meals based on tracked activities and enable the customer to tailor calorie intake based on activities. 
 <br>
 
 ### Connect other Apps with Foodle
@@ -25,23 +25,12 @@ Based on data from the phone's calendar and the geo positioning the App could pr
 
 ### Receive meal recommendations based on past choices and likes
 Based on data from past orders, ratings and recommendations Foodle can suggest meal recommendations. 
+Outlook would be based on principles from Fleisch which highlights that humans are creatures of habit trends among their behavior patterns which can be discovered. Predictive behaviors describe forecast on certain behavior based on data input and analysis.
 
 
 
 --------------------
 
 
-
-## Outlook based on principles from Fleisch:
-- Since humans are creatures of habit trends among their behavior patterns can be discovered. Predictive behavior describes forecast on certain behavior based on data input and analysis.
-
--Since humans are creatures of habit trends among their behavior patterns can be discovered. Predictive behavior describes forecast on certain behavior based on data input and analysis. [1]
-
-## Outlook based on IoT Design Principles:
-- Sensors record the environment of the object and the user interactions with the object.
-Network capabilities enable the networking with other smart objects, the access to internet services or the interaction with people.
-
-## Outlook based on IoT principles of embedded systems:
-Embedded systems contain the combination of software and hardware components necessary to complete a specific functionality of task. These systems can have, but do not require, a user interface, with which the user can access the provided functionality. An embedded system is an engineering artifact involving computation that is subject to physical constraints When integrating embedded systems in everyday objects.
 
 
