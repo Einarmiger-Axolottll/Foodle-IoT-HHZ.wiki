@@ -1,5 +1,5 @@
 A User Story Map is constantly evolving. After gaining new insights from the first iteration we updated our Story Map. 
-We have identified several issues in regards of the missing restaurant feeling, as there has been to much manual work which has to be done by the user.
+We have identified several issues in regards of the lacking restaurant feeling, as there is still too much manual work perceived by the user.
 
 The following iterations present extensions of the IoT solution and the proposed value: 
 
