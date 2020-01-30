@@ -13,8 +13,12 @@ One option is to connect wearables such as Apple iPhone, or Fitness Trackers wit
 Such a solution would enable Foodle to recommend meals based on tracked activities and enable the customer to tailor calorie intake based on activities. 
 
 
-### Connect other Apps with Foodle
 
+### Connect other Apps with Foodle
+Specified nutrition apps such as Yazio can be linked with Foodle. That would enable Foodle to extract tailored the customers' nutrition plans and fine-tune meal recommendations. 
+
+
+### Connect Foodle with Social Media Accounts
 
 
 ### Receive Saisonal Meal Recommendations
@@ -24,6 +28,7 @@ Such a solution would enable Foodle to recommend meals based on tracked activiti
 
 
 ### Include User Ratings and Recommendations on the App
+
 
 --------------------
 Ausblick auf weitere Iterationen, wie könnte man Business Model anpassen → Bernd: 
