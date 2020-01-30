@@ -21,7 +21,7 @@ With the use of our Foodle IoT application, it is possible to continuously monit
 #### Machine-to-Machine (M2M)
 The oven and the appropriate music and light selection by the integrated smart devices are identified as process participants by IoT technology and managed as a holistic business system in the process.
 #### Integration of User
-The app and any error messages, for example when scanning the NFC tag, provide the user with direct feedback. The flashing of the light devices signals the status of the finished meal. All in all, our IoT application enables effective meal preparation similar to a restaurant experience.
+The app and any error messages, for example when scanning the NFC tag, provide the user with direct feedback. The flashing of the light device signals the status of the finished meal. All in all, our IoT application enables effective meal preparation similar to a restaurant experience.
 
 ## Predictive Behavior
 With the app, the order history can be taken into account for future orders and, for example, automatically make suggestions for meals on certain days or at specific times of the day. At present, however, this intelligence based on the analysis of order data is not (yet) the focus go our use case and is therefore considered more as an outlook.
