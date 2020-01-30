@@ -9,6 +9,8 @@ Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on 
 ### Connect my wearable(s) with the Foodle
 
 
+
+
 ### Connect other Apps with Foodle
 
 
