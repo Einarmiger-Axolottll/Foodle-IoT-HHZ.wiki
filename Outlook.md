@@ -1,3 +1,5 @@
+Outlook: Ausblick auf weitere Iterationen, wie könnte man Business Model anpassen → Bernd:  (Extended Restaurant Service at Home?, iWatch, Fitness Tracker & Food Recommendation, Check Part User Stories Outlook, Bewertungen, User Behavior from Past with Recommendation, Saisonal Recommendation, )
+
 Outlook for further iterations.
 - User Stories etc. 
 - Testing with more users?
