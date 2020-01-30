@@ -14,7 +14,7 @@ Sensors record the environment of the object and the user interactions with the 
 <br>
 
 ### Connect other Apps with Foodle
-Specified nutrition apps such as Yazio can be linked with Foodle. That would enable Foodle to extract tailored the customers' nutrition plans and fine-tune meal recommendations. 
+Specified nutrition apps such as Yazio could be linked with Foodle. That would enable Foodle to extract pre-defined and tailored nutrition plans of customers and further fine-tune meal recommendations. 
 <br>
 
 ### Link Foodle with social media accounts
