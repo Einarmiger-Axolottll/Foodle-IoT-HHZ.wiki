@@ -28,3 +28,10 @@ At Foodle, the IoT business model as a hybrid solution consist of food delivery 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischformel.jpg)
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischlogik.jpg)
+
+## Decision for the MVP
+The MVP's goal is to validate the underlying value proposition of the service through an initial execution. With Foodle, the proposed core value consists of a restaurant experience at home through the application of embedded IoT. In the MVP, the essential process steps for mapping the value proposition are selected in form of epics, each with at least one user story. 
+Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on personalized eating habits and the automatic transmission of cooking settings to the smart kitchen devices. 
+<br>
+
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/User%20Story%20Mapping_MVP_I1.png)
