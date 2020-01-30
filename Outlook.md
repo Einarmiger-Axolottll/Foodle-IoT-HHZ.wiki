@@ -1,9 +1,11 @@
-Outlook: Ausblick auf weitere Iterationen, wie könnte man Business Model anpassen → Bernd:  (Extended Restaurant Service at Home?, iWatch, Fitness Tracker & Food Recommendation, Check Part User Stories Outlook, Bewertungen, User Behavior from Past with Recommendation, Saisonal Recommendation, )
-
-Outlook for further iterations.
-- User Stories etc. 
-- Testing with more users?
-
+Outlook: Ausblick auf weitere Iterationen, wie könnte man Business Model anpassen → Bernd: 
+- Extended Restaurant Service at Home?, 
+- iWatch, 
+- Fitness Tracker
+- Link with Yazio
+- Food Recommendations based on predicted Behaviour
+- Bewertungen
+- Saisonal Recommendation
 We agreed to focus on the IoT embedded restaurant replicator for the first two iterations of our use case. 
 Therefore, the outlook for iteration 3 may include the following user stories:
 - As a user I want to register on the Foodle portal with my email address.
@@ -26,11 +28,6 @@ Network capabilities enable the networking with other smart objects, the access 
 ## Outlook based on IoT principles of embedded systems:
 Embedded systems contain the combination of software and hardware components necessary to complete a specific functionality of task. These systems can have, but do not require, a user interface, with which the user can access the provided functionality. An embedded system is an engineering artifact involving computation that is subject to physical constraints When integrating embedded systems in everyday objects.
 
-## The Internet of Things‐Products‐Services Logic
-At Foodle, the IoT business model as a hybrid solution consist of food delivery (physically in a box) and the enrichment through automated food cooking and SmartHome Management (IT-based services).
-
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischformel.jpg)
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischlogik.jpg)
 
 ## Decision for the MVP
 The MVP's goal is to validate the underlying value proposition of the service through an initial execution. With Foodle, the proposed core value consists of a restaurant experience at home through the application of embedded IoT. In the MVP, the essential process steps for mapping the value proposition are selected in form of epics, each with at least one user story. 
