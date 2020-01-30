@@ -4,7 +4,7 @@ In the following, the fundamental economic principles are briefly explained, whi
 "A real world-to-virtual world media break occurs when a piece of information is transferred from one carrier medium, e.g., a bar code, to another, e.g., a database that serves a warehouse management system. When things become computers, these media breaks, along with their attached costs, fade away." [1]
 
 ## Rebound-Effect
-Rebound effects are produces when variable transaction costs shrink. "As the price of a sensing event declines, it becomes more attractive to sense more often." [1] 
+Rebound effects are produced when variable transaction costs shrink. "As the price of a sensing event declines, it becomes more attractive to sense more often." [1] 
 
 ## High Resolution Sensing
 When sensing is (nearly) free it allows seamless monitoring of all objects of a business process in real time, hence optimal process efficiency can be achieved by reactions in real time. [1]
