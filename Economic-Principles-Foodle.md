@@ -19,7 +19,7 @@ With the use of our Foodle IoT application, it is possible to continuously monit
 
 ## IoT Value Driver
 #### Machine-to-Machine (M2M)
-The oven and the appropriate music and light selection by the integrated smart devices are identified as process participants by IoT technology and managed as a holistic business systems in the process.
+The oven and the appropriate music and light selection by the integrated smart devices are identified as process participants by IoT technology and managed as a holistic business system in the process.
 #### Integration of User
 The app and any error messages, for example when scanning the NFC tag, provide the user with direct feedback. The flashing of the light devices signals the status of the finished meal. All in all, our IoT application enables effective meal preparation similar to a restaurant experience.
 
