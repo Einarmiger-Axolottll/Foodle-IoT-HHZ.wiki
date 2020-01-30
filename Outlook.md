@@ -22,3 +22,9 @@ Network capabilities enable the networking with other smart objects, the access 
 
 ## Outlook based on IoT principles of embedded systems:
 Embedded systems contain the combination of software and hardware components necessary to complete a specific functionality of task. These systems can have, but do not require, a user interface, with which the user can access the provided functionality. An embedded system is an engineering artifact involving computation that is subject to physical constraints When integrating embedded systems in everyday objects.
+
+## The Internet of Things‐Products‐Services Logic
+At Foodle, the IoT business model as a hybrid solution consist of food delivery (physically in a box) and the enrichment through automated food cooking and SmartHome Management (IT-based services).
+
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischformel.jpg)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Fleischlogik.jpg)
