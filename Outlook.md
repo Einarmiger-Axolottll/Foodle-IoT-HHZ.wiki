@@ -1,13 +1,27 @@
-## Current MVP
+## Current MVP based on Iteration 1 and 2
 As elaborated during Iteration 1 and 2 Foodle's core value consists of a restaurant experience at home through the application of embedded IoT. In the MVP, the essential process steps for mapping the value proposition are selected in form of epics, each with at least one user story. 
 Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on personalized eating habits and the automatic transmission of cooking settings to the smart kitchen devices. Iteration 2 included a smart lock solution to enable Foodle Delivery Services providers to enter the house and prepare the meal before arrival of the customer.
 <br>
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/User%20Story%20Mapping_MVP_I1.png)
 
+## Outlook
+### Connect my wearable(s) with the Foodle
 
 
-Outlook: Ausblick auf weitere Iterationen, wie könnte man Business Model anpassen → Bernd: 
+### Connect other Apps with Foodle
+
+
+### Receive Saisonal Meal Recommendations
+
+
+### Receive Meal Recommendations based on my Activities, past Choices and possible Likes
+
+
+### Include User Ratings and Recommendations on the App
+
+--------------------
+Ausblick auf weitere Iterationen, wie könnte man Business Model anpassen → Bernd: 
 - Extended Restaurant Service at Home?, 
 - iWatch, 
 - Fitness Tracker
