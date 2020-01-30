@@ -30,7 +30,7 @@ With the app, the order history can be taken into account for future orders and,
 Through the IoT enabled connection between the FoodleBox, FoodleApp and the oven, the latter is triggered and monitored with the optimal settings for the expected meal. Consequently, the process of (automatic) meal preparation is made more effective.
 
 ## IoT generates new information for business decisions or enables new behavior in business processes
-Through the Foodle, the user is no longer dependent on, for example, the opening hours of the favorite Italian restaurant and can still experience a restaurant atmosphere anytime at home. Additionally, the experience can be increasingly personalized.
+Through Foodle, the user is no longer dependent on, for example, the opening hours of the favorite Italian restaurant and can still experience a restaurant atmosphere anytime at home. Additionally, the experience can be increasingly personalized.
 
 ## The Internet of Things‐Products‐Services Logic
 At Foodle, the IoT business model as a hybrid solution consist of food delivery (physically in a box) and the enrichment through automated food cooking and SmartHome Management (IT-based services).
