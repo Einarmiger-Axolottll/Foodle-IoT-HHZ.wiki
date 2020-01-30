@@ -15,3 +15,7 @@ From Fleisch:
 - Since humans are creatures of habit trends among their behavior patterns can be discovered. Predictive behavior describes forecast on certain behavior based on data input and analysis.
 
 -Since humans are creatures of habit trends among their behavior patterns can be discovered. Predictive behavior describes forecast on certain behavior based on data input and analysis. [1]
+
+From Design Principles:
+- Sensors record the environment of the object and the user interactions with the object.
+Network capabilities enable the networking with other smart objects, the access to internet services or the interaction with people.
