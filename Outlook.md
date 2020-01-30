@@ -7,13 +7,15 @@ Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on 
 
 ## Outlook
 ### Connect my wearable(s) with the Foodle
+One option is to connect wearables such as Apple iPhone, or Fitness Trackers with the Foodle App.
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/iWatch.png)
 
-
+Such a solution would enable Foodle to recommend meals based on tracked activities and enable the customer to tailor calorie intake based on activities. 
 
 
 ### Connect other Apps with Foodle
 
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/iWatch.png)
+
 
 ### Receive Saisonal Meal Recommendations
 
