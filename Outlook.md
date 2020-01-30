@@ -18,14 +18,14 @@ Specified nutrition apps such as Yazio could be linked with Foodle. That would e
 <br>
 
 ### Link Foodle with social media accounts
-The link of Foodle with Facebook or Instagram will enable to log-in with already set social media accounts. It would further provide the possibility to post and blog experiences directly on social media platforms and exchange experiences with other users.
+The link of Foodle with Facebook or Instagram would facilitate to log-in with already set social media accounts. It would further provide the possibility to post and blog experiences directly on social media platforms and exchange experiences with other users.
 
 ### Receive saisonal and local meal recommendations
 Based on data from the phone's calendar and the geo positioning functionality the App could provide local and/or saisonal meal recommendations. 
 
 ### Receive meal recommendations based on past choices and likes
-Based on data from past orders, ratings and recommendations Foodle can suggest meal recommendations. 
-Outlook would be based on principles from Fleisch which highlights that humans are creatures of habit trends among their behavior patterns which can be discovered. Predictive behaviors describe forecast on certain behavior based on data input and analysis.
+Based on data from past orders, ratings and recommendations Foodle could suggest meal recommendations. 
+It would be based on principles from Fleisch which highlights that humans are creatures of habit trends among their behavior patterns which can be discovered. Predictive behaviors describe forecast on certain behavior based on data input and analysis.
 
 
 
