@@ -11,11 +11,14 @@ Therefore, the outlook for iteration 3 may include the following user stories:
 - As a user I want to get recommendations based on my eating history or seasonal offers.
 - As a user I want to scan the QR-code instead of NFC-Code on the FoodleBox via smartphone.
 
-From Fleisch:
+## Outlook based on principles From Fleisch:
 - Since humans are creatures of habit trends among their behavior patterns can be discovered. Predictive behavior describes forecast on certain behavior based on data input and analysis.
 
 -Since humans are creatures of habit trends among their behavior patterns can be discovered. Predictive behavior describes forecast on certain behavior based on data input and analysis. [1]
 
-From Design Principles:
+## Outlook based on IoT Design Principles:
 - Sensors record the environment of the object and the user interactions with the object.
 Network capabilities enable the networking with other smart objects, the access to internet services or the interaction with people.
+
+## Outlook based on IoT principles of embedded systems:
+Embedded systems contain the combination of software and hardware components necessary to complete a specific functionality of task. These systems can have, but do not require, a user interface, with which the user can access the provided functionality. An embedded system is an engineering artifact involving computation that is subject to physical constraints When integrating embedded systems in everyday objects.
