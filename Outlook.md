@@ -1,3 +1,12 @@
+## Current MVP
+As elaborated during Iteration 1 and 2 Foodle's core value consists of a restaurant experience at home through the application of embedded IoT. In the MVP, the essential process steps for mapping the value proposition are selected in form of epics, each with at least one user story. 
+Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on personalized eating habits and the automatic transmission of cooking settings to the smart kitchen devices. Iteration 2 included a smart lock solution to enable Foodle Delivery Services providers to enter the house and prepare the meal before arrival of the customer.
+<br>
+
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/User%20Story%20Mapping_MVP_I1.png)
+
+
+
 Outlook: Ausblick auf weitere Iterationen, wie könnte man Business Model anpassen → Bernd: 
 - Extended Restaurant Service at Home?, 
 - iWatch, 
@@ -30,9 +39,3 @@ Network capabilities enable the networking with other smart objects, the access 
 Embedded systems contain the combination of software and hardware components necessary to complete a specific functionality of task. These systems can have, but do not require, a user interface, with which the user can access the provided functionality. An embedded system is an engineering artifact involving computation that is subject to physical constraints When integrating embedded systems in everyday objects.
 
 
-## Decision for the MVP
-The MVP's goal is to validate the underlying value proposition of the service through an initial execution. With Foodle, the proposed core value consists of a restaurant experience at home through the application of embedded IoT. In the MVP, the essential process steps for mapping the value proposition are selected in form of epics, each with at least one user story. 
-Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on personalized eating habits and the automatic transmission of cooking settings to the smart kitchen devices. 
-<br>
-
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/User%20Story%20Mapping_MVP_I1.png)
