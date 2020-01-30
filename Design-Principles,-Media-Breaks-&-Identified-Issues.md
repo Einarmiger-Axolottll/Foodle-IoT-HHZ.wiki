@@ -1,11 +1,11 @@
 ## Check of IoT Design principles 
 Does our IoT application fulfil the IoT Design Principles?
-* _Invisibility_
-
-* _Manual Override_
-
+* _Invisibility_ <br>
+The user does not see the technology, Foodle connects the different IoT devices in the background via IFTTT. Hence, the user does not have to control the smart devices, such as the lamp, separately.
+* _Manual Override_ <br>
+When ordering, the user can adjust the original ingredients list for the chosen meal directly by adding or removing items. Furthermore, the user can always adjust the cooking time of the oven if he wishes to have the meal cooked differently, e.g. more crisp or done. 
 * _Feedback_ <br>
-User receives feedback as soon as an action has been successful, e.g. when the scan of the NFC tag has worked or the meal is prepared. 
+The user receives feedback as soon as an action has been successful, e.g. when the scan of the NFC tag worked or the meal is ready to be eaten. 
 
 The fundamental idea of IoT is to embed smart objects (devices with sensors and communication technologies) in our environment.
 The device as such is still fully recognizable and usable but has additional benefits for the user due to the embedded computer:
@@ -14,7 +14,7 @@ Sensors record the environment of the object and the user interactions with the 
 Network capabilities enable the networking with other smart objects, the access to internet services or the interaction with people.
 The smart object captures the user’s situation and reacts accordingly. In order to ensure that the technology reacts/interacts to a certain extent in the same way as a user would do, it is recommended that the design principles characteristics of IoT are observed during the development process.
 
-We observed the following three design principles during the development of our IoT application:
+We observed the following three IoT design principles during the development of our IoT application:
 
 Invisibility
 The Invisibility of an IoT application is given if the technology works in the background, i.e. the user does not have to use the technology separately nor in addition to the object.
