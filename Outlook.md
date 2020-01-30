@@ -10,3 +10,5 @@ Therefore, the outlook for iteration 3 may include the following user stories:
 - As a user I want a meal matching to my current body status ordered. 
 - As a user I want to get recommendations based on my eating history or seasonal offers.
 - As a user I want to scan the QR-code instead of NFC-Code on the FoodleBox via smartphone.
+
+- Since humans are creatures of habit trends among their behavior patterns can be discovered. Predictive behavior describes forecast on certain behavior based on data input and analysis.
