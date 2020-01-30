@@ -24,13 +24,13 @@ The oven and the appropriate music and light selection by the integrated smart d
 The app and any error messages, for example when scanning the NFC tag, provide the user with direct feedback. The flashing of the light device signals the status of the finished meal. All in all, our IoT application enables effective meal preparation similar to a restaurant experience.
 
 ## Predictive Behavior
-With the app, the order history can be taken into account for future orders and, for example, automatically make suggestions for meals on certain days or at specific times of the day. At present, however, this intelligence based on the analysis of order data is not (yet) the focus go our use case and is therefore considered more as an outlook.
+With the app, the order history can be taken into account for future orders and, for example, automatically make suggestions for meals on certain days or at specific times of the day. At present, however, this intelligence based on the analysis of order data is not (yet) the focus of our use case and is therefore considered more as an outlook.
 
 ## IoT as a new kind of measurement method / instrument for business processes
 Through the IoT enabled connection between the FoodleBox, FoodleApp and the oven, the latter is triggered and monitored with the optimal settings for the expected meal. Consequently, the process of (automatic) meal preparation is made more effective.
 
 ## IoT generates new information for business decisions or enables new behavior in business processes
-Through the FoodleApp, the user is no longer dependent on, for example, the opening hours of his/her favorite Italian restaurant and he can still experience a restaurant atmosphere anytime at home. Additionally, the experience can be increasingly personalized.
+Through the FoodleApp, the user is no longer dependent on, for example, the opening hours of the favorite Italian restaurant and can still experience a restaurant atmosphere anytime at home. Additionally, the experience can be increasingly personalized.
 
 ## The Internet of Things‐Products‐Services Logic
 At Foodle, the IoT business model as a hybrid solution consist of food delivery (physically in a box) and the enrichment through automated food cooking and SmartHome Management (IT-based services).
