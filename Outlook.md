@@ -6,7 +6,7 @@ Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/User%20Story%20Mapping_MVP_I1.png)
 
 ## Outlook
-### Connect my wearable(s) with the Foodle
+### Connect my wearable(s) with Foodle
 One option is to connect wearables such as Apple iPhone, or Fitness Trackers with the Foodle App.
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/iWatch.png)
 
