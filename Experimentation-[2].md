@@ -21,5 +21,4 @@ Restaurant Feeling
 
 Interviews with users
 
-
-Couch_2.jpg
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Couch_2.jpg)
