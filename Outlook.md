@@ -13,6 +13,7 @@ Therefore, the focus for the MVP / iteration 1 is set to a meal choice based on 
 
 ### Connect other Apps with Foodle
 
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/iWatch.png)
 
 ### Receive Saisonal Meal Recommendations
 
