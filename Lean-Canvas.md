@@ -1,4 +1,4 @@
-The Lean Canvas is based on the Business Modell Canvas from Osterwalder and is adapted to the lean startup. It helps to create a general understanding of the business model without spending a lot of time on a business plan. The lean canvas helps us to identify the key factors for our business model.
+The Lean Canvas is based on the Business Model Canvas from Osterwalder and is adapted to the lean startup. It helps to create a general understanding of the business model without spending a lot of time on a business plan. The lean canvas helps us to identify the key factors for our business model.
 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Lean_Canvas_I1.png)
