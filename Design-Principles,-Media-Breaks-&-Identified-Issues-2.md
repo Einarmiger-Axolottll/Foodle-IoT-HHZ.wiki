@@ -1,11 +1,6 @@
-## Check of IoT Design principles 
-Does our IoT application fulfil the IoT Design Principles?
-* _Invisibility_
+## Change in IoT design principles compared to iteration 1
 
-* _Manual Override_
-
-* _Feedback_ <br>
-User receives feedback as soon as an action has been successful, e.g. when the scan of the RFID tag has worked or the meal is prepared. 
+With the addition of embedding one further IoT component, the Nuki smart lock, the IoT design principles of our solution are still fulfilled as explained in integration 1. 
 
 ## Media Breaks
 ### Elimination of Media Breaks Iteration 1
