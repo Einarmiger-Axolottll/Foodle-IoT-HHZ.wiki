@@ -29,7 +29,7 @@ It would be based on principles from Fleisch which highlights that humans are cr
 
 
 
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Food_Recomm.png)
 
 
 
