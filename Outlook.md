@@ -28,7 +28,6 @@ Based on data from past orders, ratings and recommendations Foodle could suggest
 It would be based on principles from Fleisch which highlights that humans are creatures of habit trends among their behavior patterns which can be discovered. Predictive behaviors describe forecast on certain behavior based on data input and analysis.
 
 
-
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Food_Recomm.png)
 
 
