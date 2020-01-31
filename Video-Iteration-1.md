@@ -1,3 +1,3 @@
 In order to identify our weak spots and visualize our test scenario, we created an explanatory video of process. 
 
-[![Everything Is AWESOME](https://img.youtube.com/vi/UC87j2zOXUU/0.jpg)](https://youtu.be/UC87j2zOXUU "IoT Iteration 1")
+[![Everything Is AWESOME](https://www.youtube.com/watch?v=UC87j2zOXUU&list=PLGnzVVwA6QWifnsIjLtE4CXwH_L1wq3vb "IoT Iteration 1")
