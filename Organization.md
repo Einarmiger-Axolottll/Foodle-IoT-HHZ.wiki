@@ -19,4 +19,4 @@ The brainstorming and value concept as well as the documentation of the principl
 
 In order to increase the team's emotional connection and involvement in the project, a mascot was defined at the start. The team has chosen the One-Armed Axolotl:
 
-![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/TeamMascot.pngraw=true)
+![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/TeamMascot.png?raw=true)
