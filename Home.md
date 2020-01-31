@@ -8,6 +8,6 @@ With the goal of creating a user-centered IoT solution minimum viable product (M
 
 ## Project Mascot
 
-In order to increase the team's emotional connection and involvement in the project, a mascot was defined at the start. The team has chosen the One-Armed Axolotl:
+In order to increase the group's emotional connection and team spirit, a mascot was chosen. The team selected the One-Armed Axolotl:
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/TeamMascot.png?raw=true)
