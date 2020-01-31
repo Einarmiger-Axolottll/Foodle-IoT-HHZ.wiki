@@ -2,14 +2,12 @@
 
 | Teammember       |Responsibilities| 
 | :------------- |:-------------|
-| Violetta Gordienko | Video design and business case |
-| Stefanie Gumpert | Living lab, design principles and test set-up |   
-| Jenny Heidelberger | Evaluation of lessons learned per evaluation | 
-| Bernd Heisler | s |
-| Felix Losch | s |
-| Yara Schütz | s |
-
-
+| Violetta Gordienko | Video Design and Business Case, Test Set-up |
+| Stefanie Gumpert | Living Lab, Design Principles and Test Set-up, User Story Map|   
+| Jenny Heidelberger | Evaluation of Lessons-learned per Evaluation | 
+| Bernd Heisler | Mock-up, Hypothesees, Video, Outlook|
+| Felix Losch | IoT principles, Test Set-up, Video and Voice-overs |
+| Yara Schütz | Presentation, User Story Map, MVP, Test Set-up |
 
 
 ## Brainstorming and Time Schedule for Hackathon
