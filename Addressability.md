@@ -36,4 +36,4 @@ The communication between the bridge and the smart lock is executed via Bluetoot
 
 `[4] https://ifttt.com/hue`
 
-`[5] https://graquantum.com/basics-bluetooth-bluetooth-work/
+`[5] https://graquantum.com/basics-bluetooth-bluetooth-work/`
