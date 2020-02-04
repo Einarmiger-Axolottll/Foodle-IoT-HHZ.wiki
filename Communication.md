@@ -58,6 +58,7 @@ The lock needs to provide access to smartphones directly via Bluetooth and indir
 * The lock can still be reached via Bluetooth, even if the wireless network is not available. 
 * Bluetooth is a low-power technology when compared to WiFi. Therefore the smart lock can enjoy all the benefits of having access to the internet while providing a long battery life. 
 * Using the cloud account as well as an API provided by the Nuki server, other services such as Foodle can access the features provided by the Nuki smart lock. 
+
 [10]
 
 ### References
