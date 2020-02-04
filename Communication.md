@@ -52,6 +52,14 @@ Third party services or devices have the option to access an API on the server, 
 ## Foodle App / Server
 There is no direct interaction between Foodle and the smarthome system. Foodle is responsible for the user interaction throughout the delivery process, up until the point where the user scans the NFC-Tag on the package. At this point a shortcut to IFTTT directly starts the triggers set within the automation platform. 
 
+## Nuki Smartlock
+The lock needs to provide access to smartphones directly via Bluetooth and indirectly via the cloud, in case the smartphone is not currently in proximity to the lock. For this reason and similar to Philips Hue, Nuki uses a two-tier architecture. The lock is placed on the door without any wiring. Close to the door, a bridge is placed into a power socket. This bridge connects to the lock via Bluetooth 5, a low-power point-to-point transmission technology. In order to connect the system to the internet, the Nuki bridge is equipped with a wireless transmitter that allows the lock to log in to the Nuki servers using the provided credentials. This system architecture reaps several benefits. 
+
+* The lock can still be reached via Bluetooth, even if the wireless network is not available. 
+* Bluetooth is a low-power technology when compared to WiFi. Therefore the smart lock can enjoy all the benefits of having access to the internet while providing a long battery life. 
+* Using the cloud account as well as an API provided by the Nuki server, other services such as Foodle can access the features provided by the Nuki smart lock. 
+[10]
+
 ### References
 
 `[1] https://developer.bosch.com/web/xdk/http`
@@ -71,3 +79,5 @@ There is no direct interaction between Foodle and the smarthome system. Foodle i
 `[8] A Novel Design of IEEE 802.15.4 and Solar Based Autonomous Water Quality Monitoring Prototype using ECHERP - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/IEEE-802154-ZigBee-Architecture_fig1_259866126 [accessed 5 Jan, 2020] `
 
 `[9] https://developer.home-connect.com/how_it_works`
+
+`[10] https://nuki.io/wp-content/uploads/2016/04/datenblatt-smartlock-en.pdf`
