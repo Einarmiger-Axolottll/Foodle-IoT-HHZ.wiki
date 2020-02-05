@@ -31,7 +31,7 @@ During the course of Iteration 1 we are identified the following new Media Break
 ## Identified issues
 Performing the tests and the whole process in one go, some issues where identified:
 1. In order to write the needed information on a NFC-tag, the supplier needs a specific device. In addition, they have to be cautious to put the tag on every box with the right tag. Once the tag is missing, it is not possible to activate the system. 
-2. User has still a lot of manuell steps until he can enjoy his meal. The current process does not differ much from a simple (pizza) order. On the contrary the user has to scan a tag, before he can even start the meal preparation and the creation of the atmosphere. This step is usually not present in a restaurant
-3. Depending on the meal, the cooking and possible preparation time can take up to 40 min to one hour. In a restaurant you also have waiting time but it seldom goes up to one hour. 
+2. User has still a lot of manuell steps until he can enjoy his meal. The current process does not differ much from a simple (pizza) order. On the contrary, the user has to scan a tag, before he can even start the meal preparation and the creation of the atmosphere. This step is usually not present in a restaurant.
+3. Depending on the meal, the cooking and possible preparation time can take up 40 min to one hour. In a restaurant you also have waiting time but it seldomly goes up to one hour. 
 
 Identified Media Breaks and Issues of Foodle after Iteration 1 are considered in the Co-Creation Phase of Iteration 2.
