@@ -17,5 +17,5 @@ The Media Breaks 1 and 2 from the Iteration 1 continue to exist for the time bei
 
 ## Identified issues
 The second iteration showed us some issues and questions which have not yet been addressed: 
-1. The application is only available for smartphones at the moment. People preferably using wearables may experience less of a customer experience. Our target group is also an intensive user of voice assistents such as Alexa or Siri. This function is also still not implemented. 
+1. The application is only available for smartphones at the moment. People preferably using wearables may experience less of a customer experience. Our target group is also an intensive user of voice assistants such as Alexa or Siri. This function is also still not implemented. 
 2. During the meal order the uses gets generic proposition and has to search for the favorite dishes with the search possibility. The system does not yet learn what preferences the user has. 
