@@ -44,6 +44,7 @@
 ## Video
 #### [Video Iteration 1](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Video-Iteration-1)
 #### [Video Iteration 2](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Video-Iteration-2)
+#### [Video Economical Principles](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Economical-Principles)
 
 ## Presentation
 #### [Presentation](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/wiki/Presentation)
