@@ -6,8 +6,8 @@
 | Stefanie Gumpert | Living Lab, Design Principles and Test Set-up, User Story Map, Video Edit|   
 | Jenny Heidelberger | Economic Principles, Evaluation of Lessons-learned| 
 | Bernd Heisler | Mock-up, Hypotheses, Video, Outlook|
-| Felix Losch | IoT principles, Test Set-up, Video and Voice-overs |
-| Yara Schütz | Presentation, User Story Map, Test Set-up |
+| Felix Losch | IoT principles, Test Set-up, Video and Voice-over |
+| Yara Schütz | Economic Principles, Presentation, User Story Map, Voice-over |
 
 
 ## Brainstorming and Time Schedule for Hackathon
