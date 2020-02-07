@@ -51,7 +51,7 @@ Or, you fancy Thai Food! Always a good choice. Yummie!!!
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Thai_Food_Choice.png)
 
 ## Select Meal
-For example, you want to eat Pat Thai tonight, a famous national Thai meal. Swipe to the section 'Ingredients' to have a look into what's inside the meal. Continue to 'Order' if that is your choice of tonight.
+For example, you want to eat Pad Thai tonight, a famous national Thai meal. Swipe to the section 'Ingredients' to have a look into what's inside the meal. Continue to 'Order' if that is your choice of tonight.
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Order_Meal.png)
 
@@ -66,6 +66,6 @@ Place the order for your favorite choice, check the price, determine for how man
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Order.png)
 
 ## Scan Code
-Yes - just scan the Code, the rest will start automatically. Ins't this just Great! 
+Yes - just scan the Code, the rest will start automatically. Isn't this just Great! 
 
 ![](https://github.com/Einarmiger-Axolottll/Foodle-IoT-HHZ/blob/master/Medien/Scan_me.png)
